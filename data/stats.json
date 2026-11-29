@@ -1,15 +1,15 @@
 {
- "maj": "2026-11-28T11:50:14+00:00",
+ "maj": "2026-11-29T11:58:50+00:00",
  "compteurs": {
   "sources_ok": 127,
   "sources_en_erreur": 17,
-  "titres_retenus": 166,
-  "offres_gardees": 166,
-  "nouvelles": 5,
-  "offres_lues": 19619
+  "titres_retenus": 165,
+  "offres_gardees": 165,
+  "nouvelles": 0,
+  "offres_lues": 19633
  },
  "rejets_par_raison": {
-  "8 ans d'expérience demandés": 13,
+  "8 ans d'expérience demandés": 12,
   "5 ans d'expérience demandés": 11,
   "4 ans d'expérience demandés": 9,
   "7 ans d'expérience demandés": 8,
@@ -48,7 +48,7 @@
   },
   "Databricks (greenhouse)": {
    "statut": "ok",
-   "lues": 888,
+   "lues": 889,
    "titres_retenus": 1
   },
   "Figma (greenhouse)": {
@@ -58,7 +58,7 @@
   },
   "Coinbase (greenhouse)": {
    "statut": "ok",
-   "lues": 256,
+   "lues": 257,
    "titres_retenus": 3
   },
   "Cloudflare (greenhouse)": {
@@ -93,7 +93,7 @@
   },
   "Brex (greenhouse)": {
    "statut": "ok",
-   "lues": 266,
+   "lues": 262,
    "titres_retenus": 0
   },
   "Lyft (greenhouse)": {
@@ -103,8 +103,8 @@
   },
   "Pinterest (greenhouse)": {
    "statut": "ok",
-   "lues": 165,
-   "titres_retenus": 1
+   "lues": 164,
+   "titres_retenus": 0
   },
   "Dropbox (greenhouse)": {
    "statut": "ok",
@@ -163,7 +163,7 @@
   },
   "Toast (greenhouse)": {
    "statut": "ok",
-   "lues": 298,
+   "lues": 296,
    "titres_retenus": 1
   },
   "Gusto (greenhouse)": {
@@ -173,7 +173,7 @@
   },
   "Flexport (greenhouse)": {
    "statut": "ok",
-   "lues": 209,
+   "lues": 207,
    "titres_retenus": 1
   },
   "Faire (greenhouse)": {
@@ -188,12 +188,12 @@
   },
   "Samsara (greenhouse)": {
    "statut": "ok",
-   "lues": 296,
+   "lues": 317,
    "titres_retenus": 1
   },
   "Monzo (greenhouse)": {
    "statut": "ok",
-   "lues": 56,
+   "lues": 55,
    "titres_retenus": 0
   },
   "N26 (greenhouse)": {
@@ -297,7 +297,7 @@
   },
   "Doctolib (ashby)": {
    "statut": "ok",
-   "lues": 147,
+   "lues": 148,
    "titres_retenus": 0
   },
   "Aircall (lever)": {
