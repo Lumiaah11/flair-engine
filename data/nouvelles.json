@@ -1,6 +1,80 @@
 {
- "maj": "2026-11-29T11:58:50+00:00",
- "date": "2026-11-29",
- "total": 0,
- "offres": []
+ "maj": "2026-11-30T13:45:29+00:00",
+ "date": "2026-11-30",
+ "total": 2,
+ "offres": [
+  {
+   "id": "959cb0af55a8afa9",
+   "source": "lever",
+   "entreprise": "BlaBlaCar",
+   "titre": "Strategy & Business Analyst",
+   "lieu": "Paris, France",
+   "url": "https://jobs.lever.co/blablacar/e239510e-b6fc-4992-a302-e7e30eaa6373",
+   "publiee": "2026-11-16",
+   "pays_iso": "FR",
+   "vie": false,
+   "contrat": "CDI",
+   "teletravail": false,
+   "famille": "Stratégie corporate",
+   "pays": "France",
+   "zone": "France",
+   "code": "PAR",
+   "autorisation": "OK · France",
+   "annees_exp": 1,
+   "langues_exigees": [
+    "Français"
+   ],
+   "drapeaux": [
+    "1 an demandé",
+    "Français apprécié"
+   ],
+   "score_auto": 81,
+   "detail_score": {
+    "poste": 22,
+    "seniorite": 20,
+    "autorisation": 15,
+    "langues": 10,
+    "demarrage": 7,
+    "employeur": 7
+   },
+   "extrait": "About BlaBlaCar\n\nBlaBlaCar is the world’s leading community-based travel app enabling 40 million active members to share rides across 41 countries each year. Its technology matches drivers with empty seats with passengers heading the same way, so they can share the cost of the trip.\n\nBlaBlaCar’s mission is to be the go-to marketplace for shared travel, bringing carpooling, buses, and trains together in one place. Globally, the BlaBlaCar Group also includes Obilet, the leading online bus ticketing platform in Turkey. By partnering with over 20,000 operators, the Group offers a wide choice of affordable and sustainable transport solutions.\n\nIn 2025, the BlaBlaCar community connected 2.7 million meeting points worldwide and enabled 138 million connections between travelers. Drivers saved 568 million euros by carpooling, and all of the BlaBlaCar Group’s mobility services contributed to avoiding 4 million tonnes of CO2 emissions.\n\n\nYour Mission\n \nWe are looking for a Strategy & Business Analyst to join the team to work on developing our activities, which include carpooling, buses and train! \n \nThe Strategy & Business team is dedicated to guiding key strategic decisions and accelerating…",
+   "premiere_vue": "2026-11-30",
+   "derniere_vue": "2026-11-30"
+  },
+  {
+   "id": "ca119b6179552977",
+   "source": "service_public",
+   "entreprise": "Ministère de la Culture",
+   "titre": "Chargé de mission Stratégie et suivi territorial des Outre-mer H/F",
+   "lieu": "Paris (75), France",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-strategie-et-suivi-territorial-des-outre-mer-hf-reference-2026-2484727/",
+   "publiee": "2026-11-30",
+   "pays_iso": "FR",
+   "vie": false,
+   "contrat": "CDD",
+   "teletravail": false,
+   "famille": "Stratégie corporate",
+   "pays": "France",
+   "zone": "France",
+   "code": "PAR",
+   "autorisation": "OK · France",
+   "annees_exp": null,
+   "langues_exigees": [],
+   "drapeaux": [
+    "Secteur public"
+   ],
+   "score_auto": 70,
+   "detail_score": {
+    "poste": 21,
+    "seniorite": 12,
+    "autorisation": 15,
+    "langues": 10,
+    "demarrage": 7,
+    "employeur": 5
+   },
+   "extrait": "Employeur : Direction générale de la démocratie culturelle, des enseignements et de la recherche (DGDCER)\nAu sein de la délégation aux territoires, le chargé de mission Stratégie et suivi territorial des Outre-mer (OM) a la charge du suivi transversal des territoires ultra-marins : \n1.     Piloter, suivre et évaluer la politique ministérielle en faveur des territoires ultramarins\na.     Piloter, suivre et évaluer la stratégie ministérielle pour les OM en lien avec les directions sectorielles\n-     Animer la mise en oeuvre de la stratégie ministérielle pour les OM 2026-2030\n-     Coordonner les mesures des plans d'actions annuels. \n-     Mettre en place toute mesure d'évaluation en lien avec la démarche d'observation du service. \nb.     Coordonner pour le ministère les politiques en faveur des OM \n-     Animer le réseau des référents OM du ministère ;\n-     Comprendre et relayer les spécificités des territoires ultramarins ; \n-     Développer une expertise et une analyse au bénéfice des responsables sectoriels\n-     Assurer une veille ; \n-     Produire des notes de synthèse, éléments de langage, analyses sur la politique concernée. \n-     Elaborer le document de politique…",
+   "premiere_vue": "2026-11-30",
+   "derniere_vue": "2026-11-30"
+  }
+ ]
 }
