@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T13:45:29+00:00",
+ "maj": "2026-12-01T21:09:49+00:00",
  "rejets": [
   {
    "titre": "Finance & Strategy Analyst",
@@ -60,7 +60,7 @@
   {
    "titre": "Compute Capacity Strategy & Operations",
    "entreprise": "Anthropic",
-   "lieu": "San Francisco, CA | New York City, NY; San Francisco, California, United States",
+   "lieu": "San Francisco, CA | New York City, NY; US",
    "raison": "8 ans d'expérience demandés",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5485582008",
    "source": "greenhouse"
@@ -68,17 +68,9 @@
   {
    "titre": "Finance & Strategy, Deal Strategy",
    "entreprise": "Anthropic",
-   "lieu": "London, UK; Dublin, IE",
+   "lieu": "London, UK; IE",
    "raison": "7 ans d'expérience demandés",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5433843008",
-   "source": "greenhouse"
-  },
-  {
-   "titre": "Finance & Strategy, Deal Strategy",
-   "entreprise": "Anthropic",
-   "lieu": "San Francisco, CA | New York City, NY; San Francisco, California, United States",
-   "raison": "7 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358090008",
    "source": "greenhouse"
   },
   {
@@ -90,17 +82,33 @@
    "source": "greenhouse"
   },
   {
+   "titre": "Finance & Strategy, Deal Strategy",
+   "entreprise": "Anthropic",
+   "lieu": "San Francisco, CA | New York City, NY; US",
+   "raison": "7 ans d'expérience demandés",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358090008",
+   "source": "greenhouse"
+  },
+  {
    "titre": "Finance & Strategy, GTM - Korea",
    "entreprise": "Anthropic",
-   "lieu": "Seoul, South Korea",
+   "lieu": "Seoul, South Korea; KR",
    "raison": "10 ans d'expérience demandés",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5079133008",
    "source": "greenhouse"
   },
   {
+   "titre": "GTM Strategy and Operations, EMEA",
+   "entreprise": "Anthropic",
+   "lieu": "London, UK; GB",
+   "raison": "5 ans d'expérience demandés",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5481221008",
+   "source": "greenhouse"
+  },
+  {
    "titre": "Public Policy, Strategic Advisory",
    "entreprise": "Anthropic",
-   "lieu": "San Francisco, CA; Washington, DC; Washington, District of Columbia, United States",
+   "lieu": "San Francisco, CA; Washington, DC; US",
    "raison": "8 ans d'expérience demandés",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5473110008",
    "source": "greenhouse"
@@ -108,7 +116,7 @@
   {
    "titre": "Revenue Strategy and Operations , ANZ",
    "entreprise": "Anthropic",
-   "lieu": "Sydney, Australia; Sydney, New South Wales, Australia",
+   "lieu": "Sydney, Australia; AU",
    "raison": "8 ans d'expérience demandés",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5475156008",
    "source": "greenhouse"
@@ -116,7 +124,7 @@
   {
    "titre": "Strategy & Operations, Office of the CCO",
    "entreprise": "Anthropic",
-   "lieu": "San Francisco, CA; San Francisco, California, United States",
+   "lieu": "San Francisco, CA; US",
    "raison": "4 ans d'expérience demandés",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432995008",
    "source": "greenhouse"
@@ -450,14 +458,6 @@
    "source": "smartrecruiters"
   },
   {
-   "titre": "Specialist, Strategic Account Management",
-   "entreprise": "Delivery Hero",
-   "lieu": "Dhaka, BD",
-   "raison": "7 ans d'expérience demandés",
-   "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000113890666",
-   "source": "smartrecruiters"
-  },
-  {
    "titre": "AI Strategy & Data Transformation",
    "entreprise": "Artefact",
    "lieu": "Capital Tower, Boulevard Mly Youssef, Casablanca, Maroc",
@@ -478,7 +478,7 @@
    "entreprise": "AlixPartners",
    "lieu": "Milan",
    "raison": "langue exigée : Italien",
-   "url": "https://www.alixpartners.com/careers/7548114003?gh_jid=7548114003",
+   "url": "https://www.alixpartners.com/careers/8201894003?gh_jid=8201894003",
    "source": "greenhouse"
   },
   {
@@ -494,7 +494,7 @@
    "entreprise": "AlixPartners",
    "lieu": "Milan",
    "raison": "conseil IT ou digital",
-   "url": "https://www.alixpartners.com/careers/7548133003?gh_jid=7548133003",
+   "url": "https://www.alixpartners.com/careers/8202043003?gh_jid=8202043003",
    "source": "greenhouse"
   },
   {
