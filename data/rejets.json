@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T21:09:49+00:00",
+ "maj": "2026-12-03T02:22:39+00:00",
  "rejets": [
   {
    "titre": "Finance & Strategy Analyst",
@@ -68,6 +68,14 @@
   {
    "titre": "Finance & Strategy, Deal Strategy",
    "entreprise": "Anthropic",
+   "lieu": "San Francisco, CA | New York City, NY; US",
+   "raison": "7 ans d'expérience demandés",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358090008",
+   "source": "greenhouse"
+  },
+  {
+   "titre": "Finance & Strategy, Deal Strategy",
+   "entreprise": "Anthropic",
    "lieu": "London, UK; IE",
    "raison": "7 ans d'expérience demandés",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5433843008",
@@ -82,27 +90,11 @@
    "source": "greenhouse"
   },
   {
-   "titre": "Finance & Strategy, Deal Strategy",
-   "entreprise": "Anthropic",
-   "lieu": "San Francisco, CA | New York City, NY; US",
-   "raison": "7 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358090008",
-   "source": "greenhouse"
-  },
-  {
    "titre": "Finance & Strategy, GTM - Korea",
    "entreprise": "Anthropic",
    "lieu": "Seoul, South Korea; KR",
    "raison": "10 ans d'expérience demandés",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5079133008",
-   "source": "greenhouse"
-  },
-  {
-   "titre": "GTM Strategy and Operations, EMEA",
-   "entreprise": "Anthropic",
-   "lieu": "London, UK; GB",
-   "raison": "5 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5481221008",
    "source": "greenhouse"
   },
   {
@@ -135,14 +127,6 @@
    "lieu": "New York, New York, USA; New York, NY, United States",
    "raison": "4 ans d'expérience demandés",
    "url": "https://careers.datadoghq.com/detail/8247250/?gh_jid=8247250",
-   "source": "greenhouse"
-  },
-  {
-   "titre": "Chief of Staff to the CMO",
-   "entreprise": "Databricks",
-   "lieu": "San Francisco, California",
-   "raison": "10 ans d'expérience demandés",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8788190002",
    "source": "greenhouse"
   },
   {
@@ -196,17 +180,17 @@
   {
    "titre": "Chief of Staff, Global Sales",
    "entreprise": "Reddit",
-   "lieu": "New York City, NY; London, England, United Kingdom; New York, NY, United States",
+   "lieu": "London, United Kingdom; London, England, United Kingdom; New York, NY, United States",
    "raison": "10 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/8187521",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8249259",
    "source": "greenhouse"
   },
   {
    "titre": "Chief of Staff, Global Sales",
    "entreprise": "Reddit",
-   "lieu": "London, United Kingdom; London, England, United Kingdom; New York, NY, United States",
+   "lieu": "New York City, NY; London, England, United Kingdom; New York, NY, United States",
    "raison": "10 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/8249259",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8187521",
    "source": "greenhouse"
   },
   {
@@ -311,6 +295,14 @@
    "lieu": "New York City; United States",
    "raison": "8 ans d'expérience demandés",
    "url": "https://jobs.ashbyhq.com/openai/490c443e-d555-4fd0-a5c8-d754f6ba6d23",
+   "source": "ashby"
+  },
+  {
+   "titre": "Deal Strategy, Japan",
+   "entreprise": "OpenAI",
+   "lieu": "Tokyo, Japan; Japan",
+   "raison": "8 ans d'expérience demandés",
+   "url": "https://jobs.ashbyhq.com/openai/316dc9f8-5b89-435e-8208-0c0c42281901",
    "source": "ashby"
   },
   {
@@ -506,10 +498,10 @@
    "source": "lever"
   },
   {
-   "titre": "Chief of Staff Tech - Engineering",
+   "titre": "Chief of Staff to the CTO",
    "entreprise": "Pennylane",
-   "lieu": "Paris; France",
-   "raison": "7 ans d'expérience demandés",
+   "lieu": "France; Portugal; Germany (remote); Italy; Greece; United Kingdom; Ireland; Poland; Spain; France, Metropolitan",
+   "raison": "10 ans d'expérience demandés",
    "url": "https://jobs.ashbyhq.com/pennylane/bd676d1a-78c7-4928-bae9-a33de00bae6a",
    "source": "ashby"
   },
