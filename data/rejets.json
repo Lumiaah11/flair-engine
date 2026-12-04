@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03T02:22:39+00:00",
+ "maj": "2026-12-04T04:20:55+00:00",
  "rejets": [
   {
    "titre": "Finance & Strategy Analyst",
@@ -7,14 +7,6 @@
    "lieu": "SEA, SF, NYC, CHI; US",
    "raison": "5 ans d'expérience demandés",
    "url": "https://stripe.com/jobs/search?gh_jid=8397987",
-   "source": "greenhouse"
-  },
-  {
-   "titre": "Finance & Strategy Specialist",
-   "entreprise": "Stripe",
-   "lieu": "United States; US",
-   "raison": "5 ans d'expérience demandés",
-   "url": "https://stripe.com/jobs/search?gh_jid=8287914",
    "source": "greenhouse"
   },
   {
@@ -68,14 +60,6 @@
   {
    "titre": "Finance & Strategy, Deal Strategy",
    "entreprise": "Anthropic",
-   "lieu": "San Francisco, CA | New York City, NY; US",
-   "raison": "7 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358090008",
-   "source": "greenhouse"
-  },
-  {
-   "titre": "Finance & Strategy, Deal Strategy",
-   "entreprise": "Anthropic",
    "lieu": "London, UK; IE",
    "raison": "7 ans d'expérience demandés",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5433843008",
@@ -87,6 +71,22 @@
    "lieu": "Dublin, IE",
    "raison": "7 ans d'expérience demandés",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5437933008",
+   "source": "greenhouse"
+  },
+  {
+   "titre": "Finance & Strategy, Deal Strategy",
+   "entreprise": "Anthropic",
+   "lieu": "San Francisco, CA | New York City, NY; US",
+   "raison": "7 ans d'expérience demandés",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358090008",
+   "source": "greenhouse"
+  },
+  {
+   "titre": "Finance & Strategy, Deal Strategy - APAC",
+   "entreprise": "Anthropic",
+   "lieu": "Singapore; SG",
+   "raison": "5 ans d'expérience demandés",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5448886008",
    "source": "greenhouse"
   },
   {
@@ -119,14 +119,6 @@
    "lieu": "San Francisco, CA; US",
    "raison": "4 ans d'expérience demandés",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432995008",
-   "source": "greenhouse"
-  },
-  {
-   "titre": "GTM Strategy & Operations Senior Associate",
-   "entreprise": "Datadog",
-   "lieu": "New York, New York, USA; New York, NY, United States",
-   "raison": "4 ans d'expérience demandés",
-   "url": "https://careers.datadoghq.com/detail/8247250/?gh_jid=8247250",
    "source": "greenhouse"
   },
   {
@@ -180,17 +172,17 @@
   {
    "titre": "Chief of Staff, Global Sales",
    "entreprise": "Reddit",
-   "lieu": "London, United Kingdom; London, England, United Kingdom; New York, NY, United States",
+   "lieu": "New York City, NY; London, England, United Kingdom; New York, NY, United States",
    "raison": "10 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/8249259",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8187521",
    "source": "greenhouse"
   },
   {
    "titre": "Chief of Staff, Global Sales",
    "entreprise": "Reddit",
-   "lieu": "New York City, NY; London, England, United Kingdom; New York, NY, United States",
+   "lieu": "London, United Kingdom; London, England, United Kingdom; New York, NY, United States",
    "raison": "10 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/8187521",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8249259",
    "source": "greenhouse"
   },
   {
@@ -336,22 +328,6 @@
    "raison": "8 ans d'expérience demandés",
    "url": "https://jobs.ashbyhq.com/claylabs/2a4fb582-dd2a-476c-ae9d-542710640218",
    "source": "ashby"
-  },
-  {
-   "titre": "Chief of Staff",
-   "entreprise": "ServiceNow",
-   "lieu": "Stockholm, SE",
-   "raison": "10 ans d'expérience demandés",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000158031029",
-   "source": "smartrecruiters"
-  },
-  {
-   "titre": "Mgr. Corporate Strategy",
-   "entreprise": "ServiceNow",
-   "lieu": "Santa Clara, California, US",
-   "raison": "5 ans d'expérience demandés",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000154251149",
-   "source": "smartrecruiters"
   },
   {
    "titre": "Pflichtpraktikum in der Unternehmensstrategie",
