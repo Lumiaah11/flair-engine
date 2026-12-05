@@ -1,25 +1,25 @@
 {
- "maj": "2026-12-04T04:20:55+00:00",
+ "maj": "2026-12-05T12:00:09+00:00",
  "compteurs": {
-  "sources_ok": 125,
-  "sources_en_erreur": 19,
-  "titres_retenus": 156,
-  "offres_gardees": 160,
-  "nouvelles": 2,
-  "offres_lues": 18195
+  "sources_ok": 127,
+  "sources_en_erreur": 17,
+  "titres_retenus": 164,
+  "offres_gardees": 159,
+  "nouvelles": 6,
+  "offres_lues": 18587
  },
  "rejets_par_raison": {
   "8 ans d'expérience demandés": 13,
-  "5 ans d'expérience demandés": 10,
+  "5 ans d'expérience demandés": 12,
+  "annonce rédigée en allemand": 9,
   "4 ans d'expérience demandés": 8,
-  "annonce rédigée en allemand": 8,
+  "7 ans d'expérience demandés": 7,
   "10 ans d'expérience demandés": 7,
-  "7 ans d'expérience demandés": 6,
   "6 ans d'expérience demandés": 6,
+  "conseil IT ou digital": 3,
   "12 ans d'expérience demandés": 2,
   "langue exigée : Allemand": 2,
   "langue exigée : Italien": 2,
-  "conseil IT ou digital": 2,
   "langue exigée : Mandarin": 2,
   "langue exigée : Arabe": 2,
   "13 ans d'expérience demandés": 1
@@ -27,47 +27,47 @@
  "sources": {
   "Stripe (greenhouse)": {
    "statut": "ok",
-   "lues": 761,
+   "lues": 750,
    "titres_retenus": 8
   },
   "Airbnb (greenhouse)": {
    "statut": "ok",
-   "lues": 189,
+   "lues": 191,
    "titres_retenus": 0
   },
   "Anthropic (greenhouse)": {
    "statut": "ok",
-   "lues": 648,
-   "titres_retenus": 12
+   "lues": 668,
+   "titres_retenus": 13
   },
   "Datadog (greenhouse)": {
    "statut": "ok",
-   "lues": 387,
+   "lues": 392,
    "titres_retenus": 0
   },
   "Databricks (greenhouse)": {
    "statut": "ok",
-   "lues": 856,
+   "lues": 847,
    "titres_retenus": 0
   },
   "Figma (greenhouse)": {
    "statut": "ok",
-   "lues": 135,
+   "lues": 132,
    "titres_retenus": 1
   },
   "Coinbase (greenhouse)": {
    "statut": "ok",
-   "lues": 265,
+   "lues": 259,
    "titres_retenus": 3
   },
   "Cloudflare (greenhouse)": {
    "statut": "ok",
-   "lues": 538,
+   "lues": 539,
    "titres_retenus": 1
   },
   "Scale AI (greenhouse)": {
    "statut": "ok",
-   "lues": 162,
+   "lues": 160,
    "titres_retenus": 1
   },
   "Duolingo (greenhouse)": {
@@ -77,62 +77,62 @@
   },
   "DoorDash (greenhouse)": {
    "statut": "ok",
-   "lues": 399,
+   "lues": 401,
    "titres_retenus": 18
   },
   "Adyen (greenhouse)": {
    "statut": "ok",
-   "lues": 249,
+   "lues": 247,
    "titres_retenus": 0
   },
   "Robinhood (greenhouse)": {
    "statut": "ok",
-   "lues": 179,
+   "lues": 182,
    "titres_retenus": 0
   },
   "Brex (greenhouse)": {
    "statut": "ok",
-   "lues": 267,
+   "lues": 262,
    "titres_retenus": 0
   },
   "Lyft (greenhouse)": {
    "statut": "ok",
-   "lues": 143,
+   "lues": 147,
    "titres_retenus": 0
   },
   "Pinterest (greenhouse)": {
    "statut": "ok",
-   "lues": 149,
+   "lues": 144,
    "titres_retenus": 0
   },
   "Dropbox (greenhouse)": {
    "statut": "ok",
-   "lues": 73,
+   "lues": 78,
    "titres_retenus": 0
   },
   "Asana (greenhouse)": {
    "statut": "ok",
-   "lues": 106,
+   "lues": 111,
    "titres_retenus": 1
   },
   "GitLab (greenhouse)": {
    "statut": "ok",
-   "lues": 237,
+   "lues": 231,
    "titres_retenus": 0
   },
   "Twilio (greenhouse)": {
    "statut": "ok",
-   "lues": 108,
+   "lues": 102,
    "titres_retenus": 1
   },
   "Okta (greenhouse)": {
    "statut": "ok",
-   "lues": 367,
+   "lues": 360,
    "titres_retenus": 1
   },
   "MongoDB (greenhouse)": {
    "statut": "ok",
-   "lues": 428,
+   "lues": 432,
    "titres_retenus": 0
   },
   "Discord (greenhouse)": {
@@ -142,32 +142,32 @@
   },
   "Reddit (greenhouse)": {
    "statut": "ok",
-   "lues": 163,
+   "lues": 171,
    "titres_retenus": 2
   },
   "Instacart (greenhouse)": {
    "statut": "ok",
-   "lues": 101,
+   "lues": 104,
    "titres_retenus": 0
   },
   "Chime (greenhouse)": {
    "statut": "ok",
-   "lues": 75,
+   "lues": 77,
    "titres_retenus": 2
   },
   "Affirm (greenhouse)": {
    "statut": "ok",
-   "lues": 214,
+   "lues": 226,
    "titres_retenus": 0
   },
   "Toast (greenhouse)": {
    "statut": "ok",
-   "lues": 292,
+   "lues": 293,
    "titres_retenus": 1
   },
   "Gusto (greenhouse)": {
    "statut": "ok",
-   "lues": 83,
+   "lues": 84,
    "titres_retenus": 0
   },
   "Flexport (greenhouse)": {
@@ -177,7 +177,7 @@
   },
   "Faire (greenhouse)": {
    "statut": "ok",
-   "lues": 72,
+   "lues": 73,
    "titres_retenus": 1
   },
   "Airtable (greenhouse)": {
@@ -206,7 +206,7 @@
   },
   "Celonis (greenhouse)": {
    "statut": "ok",
-   "lues": 243,
+   "lues": 234,
    "titres_retenus": 1
   },
   "Dataiku (greenhouse)": {
@@ -216,7 +216,7 @@
   },
   "Contentsquare (lever)": {
    "statut": "ok",
-   "lues": 29,
+   "lues": 28,
    "titres_retenus": 0
   },
   "Contentful (greenhouse)": {
@@ -226,17 +226,17 @@
   },
   "Squarespace (greenhouse)": {
    "statut": "ok",
-   "lues": 20,
+   "lues": 21,
    "titres_retenus": 0
   },
   "SoFi (greenhouse)": {
    "statut": "ok",
-   "lues": 57,
+   "lues": 58,
    "titres_retenus": 0
   },
   "Bridgewater Associates (greenhouse)": {
    "statut": "ok",
-   "lues": 17,
+   "lues": 18,
    "titres_retenus": 0
   },
   "General Atlantic (greenhouse)": {
@@ -251,7 +251,7 @@
   },
   "Point72 (greenhouse)": {
    "statut": "ok",
-   "lues": 204,
+   "lues": 206,
    "titres_retenus": 1
   },
   "ICONIQ (greenhouse)": {
@@ -271,17 +271,17 @@
   },
   "ClearView Healthcare Partners (greenhouse)": {
    "statut": "ok",
-   "lues": 25,
-   "titres_retenus": 3
+   "lues": 26,
+   "titres_retenus": 4
   },
   "Spotify (lever)": {
    "statut": "ok",
-   "lues": 106,
+   "lues": 110,
    "titres_retenus": 0
   },
   "Palantir (lever)": {
    "statut": "ok",
-   "lues": 304,
+   "lues": 302,
    "titres_retenus": 0
   },
   "Mistral AI (lever)": {
@@ -290,13 +290,13 @@
   },
   "Zoox (lever)": {
    "statut": "ok",
-   "lues": 249,
+   "lues": 247,
    "titres_retenus": 0
   },
   "Doctolib (ashby)": {
    "statut": "ok",
    "lues": 137,
-   "titres_retenus": 0
+   "titres_retenus": 1
   },
   "Aircall (lever)": {
    "statut": "erreur",
@@ -309,12 +309,12 @@
   },
   "Alan (ashby)": {
    "statut": "ok",
-   "lues": 145,
+   "lues": 143,
    "titres_retenus": 0
   },
   "Back Market (ashby)": {
    "statut": "ok",
-   "lues": 27,
+   "lues": 30,
    "titres_retenus": 0
   },
   "Ledger (ashby)": {
@@ -338,12 +338,12 @@
   },
   "OpenAI (ashby)": {
    "statut": "ok",
-   "lues": 885,
-   "titres_retenus": 9
+   "lues": 884,
+   "titres_retenus": 11
   },
   "Ramp (ashby)": {
    "statut": "ok",
-   "lues": 179,
+   "lues": 185,
    "titres_retenus": 2
   },
   "Notion (ashby)": {
@@ -358,7 +358,7 @@
   },
   "ElevenLabs (ashby)": {
    "statut": "ok",
-   "lues": 96,
+   "lues": 95,
    "titres_retenus": 0
   },
   "Deel (ashby)": {
@@ -368,7 +368,7 @@
   },
   "Linear (ashby)": {
    "statut": "ok",
-   "lues": 31,
+   "lues": 30,
    "titres_retenus": 0
   },
   "Vercel (ashby)": {
@@ -383,12 +383,12 @@
   },
   "Pigment (lever)": {
    "statut": "ok",
-   "lues": 127,
+   "lues": 124,
    "titres_retenus": 0
   },
   "Harvey (ashby)": {
    "statut": "ok",
-   "lues": 370,
+   "lues": 367,
    "titres_retenus": 3
   },
   "Cohere (ashby)": {
@@ -403,17 +403,17 @@
   },
   "Sierra (ashby)": {
    "statut": "ok",
-   "lues": 200,
+   "lues": 203,
    "titres_retenus": 2
   },
   "EliseAI (ashby)": {
    "statut": "ok",
-   "lues": 109,
+   "lues": 112,
    "titres_retenus": 7
   },
   "Clay (ashby)": {
    "statut": "ok",
-   "lues": 63,
+   "lues": 62,
    "titres_retenus": 5
   },
   "Visa (smartrecruiters)": {
@@ -428,17 +428,17 @@
   },
   "Bosch (smartrecruiters)": {
    "statut": "ok",
-   "lues": 1277,
+   "lues": 1278,
    "titres_retenus": 13
   },
   "Delivery Hero (smartrecruiters)": {
    "statut": "ok",
-   "lues": 1202,
+   "lues": 1206,
    "titres_retenus": 3
   },
   "Ubisoft (smartrecruiters)": {
    "statut": "ok",
-   "lues": 146,
+   "lues": 148,
    "titres_retenus": 0
   },
   "OneTrack.AI (workable)": {
@@ -447,8 +447,9 @@
    "titres_retenus": 0
   },
   "Capital One (workday)": {
-   "statut": "erreur",
-   "message": "RetryError: HTTPSConnectionPool(host='capitalone.wd12.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/capitalone/Capital_One/jobs (Caused by ResponseError('too many 429"
+   "statut": "ok",
+   "lues": 194,
+   "titres_retenus": 3
   },
   "Mastercard (workday)": {
    "statut": "erreur",
@@ -459,8 +460,9 @@
    "message": "RetryError: HTTPSConnectionPool(host='blackstone.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/blackstone/Blackstone_Careers/jobs (Caused by ResponseError('too ma"
   },
   "Salesforce (workday)": {
-   "statut": "erreur",
-   "message": "RetryError: HTTPSConnectionPool(host='salesforce.wd12.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/salesforce/External_Career_Site/jobs (Caused by ResponseError('too"
+   "statut": "ok",
+   "lues": 184,
+   "titres_retenus": 1
   },
   "Adobe (workday)": {
    "statut": "erreur",
@@ -505,37 +507,37 @@
   },
   "Algolia (greenhouse)": {
    "statut": "ok",
-   "lues": 27,
+   "lues": 26,
    "titres_retenus": 0
   },
   "Artefact (greenhouse)": {
    "statut": "ok",
-   "lues": 84,
+   "lues": 85,
    "titres_retenus": 2
   },
   "Shift Technology (greenhouse)": {
    "statut": "ok",
-   "lues": 11,
+   "lues": 14,
    "titres_retenus": 0
   },
   "Ivalua (greenhouse)": {
    "statut": "ok",
-   "lues": 35,
+   "lues": 34,
    "titres_retenus": 0
   },
   "Dashlane (greenhouse)": {
    "statut": "ok",
-   "lues": 13,
+   "lues": 16,
    "titres_retenus": 0
   },
   "AlixPartners (greenhouse)": {
    "statut": "ok",
-   "lues": 145,
+   "lues": 144,
    "titres_retenus": 3
   },
   "DiliTrust (lever)": {
    "statut": "ok",
-   "lues": 34,
+   "lues": 33,
    "titres_retenus": 0
   },
   "Swile (lever)": {
@@ -545,7 +547,7 @@
   },
   "Malt (lever)": {
    "statut": "ok",
-   "lues": 30,
+   "lues": 29,
    "titres_retenus": 0
   },
   "360Learning (lever)": {
@@ -585,22 +587,22 @@
   },
   "Theodo (lever)": {
    "statut": "ok",
-   "lues": 143,
+   "lues": 141,
    "titres_retenus": 2
   },
   "Pennylane (ashby)": {
    "statut": "ok",
-   "lues": 206,
+   "lues": 210,
    "titres_retenus": 3
   },
   "Voodoo (ashby)": {
    "statut": "ok",
-   "lues": 107,
+   "lues": 105,
    "titres_retenus": 1
   },
   "Hexa (ashby)": {
    "statut": "ok",
-   "lues": 24,
+   "lues": 23,
    "titres_retenus": 0
   },
   "H Company (ashby)": {
@@ -615,7 +617,7 @@
   },
   "Photoroom (ashby)": {
    "statut": "ok",
-   "lues": 8,
+   "lues": 9,
    "titres_retenus": 0
   },
   "Nabla (ashby)": {
@@ -665,7 +667,7 @@
   },
   "Accor (smartrecruiters)": {
    "statut": "ok",
-   "lues": 188,
+   "lues": 173,
    "titres_retenus": 0
   },
   "Devoteam (smartrecruiters)": {
@@ -675,7 +677,7 @@
   },
   "Coface (smartrecruiters)": {
    "statut": "ok",
-   "lues": 266,
+   "lues": 273,
    "titres_retenus": 0
   },
   "Saint-Gobain (smartrecruiters)": {
@@ -685,7 +687,7 @@
   },
   "Believe (smartrecruiters)": {
    "statut": "ok",
-   "lues": 29,
+   "lues": 25,
    "titres_retenus": 0
   },
   "LVMH (smartrecruiters)": {
@@ -700,7 +702,7 @@
   },
   "Converteo (teamtailor)": {
    "statut": "ok",
-   "lues": 18,
+   "lues": 19,
    "titres_retenus": 0
   },
   "Indefi (teamtailor)": {
@@ -728,11 +730,10 @@
   "listes_html": {
    "statut": "ok",
    "lues": 50,
-   "titres_retenus": 1,
+   "titres_retenus": 0,
    "debug": {
     "iagora": [
-     "fiche sans entreprise, extrait 'the socio-economic development of regions with large-scale decarbonization—all in pursuit of the imperative to achieve carbon neutrality by 2050. By joining Egis, you become part of a high-performing company that has tripled its revenue over the past five years, reaching €2.4 billion in 2025. The Group’s ambition and its trajectory of hyper-growth are set to drive revenue beyond €4 billion by 2029. Description du poste As part of the VIE program, the position supports the ANZ Commercial Director'",
-     "pages lues : 2, fiches ouvertes : 1, avec entreprise : 0"
+     "pages lues : 2, fiches ouvertes : 0, avec entreprise : 0"
     ]
    }
   },
