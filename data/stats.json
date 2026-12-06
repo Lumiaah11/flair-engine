@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-05T12:00:09+00:00",
+ "maj": "2026-12-06T11:58:05+00:00",
  "compteurs": {
   "sources_ok": 127,
   "sources_en_erreur": 17,
-  "titres_retenus": 164,
-  "offres_gardees": 159,
-  "nouvelles": 6,
-  "offres_lues": 18587
+  "titres_retenus": 163,
+  "offres_gardees": 158,
+  "nouvelles": 0,
+  "offres_lues": 18566
  },
  "rejets_par_raison": {
   "8 ans d'expérience demandés": 13,
@@ -37,7 +37,7 @@
   },
   "Anthropic (greenhouse)": {
    "statut": "ok",
-   "lues": 668,
+   "lues": 667,
    "titres_retenus": 13
   },
   "Datadog (greenhouse)": {
@@ -47,7 +47,7 @@
   },
   "Databricks (greenhouse)": {
    "statut": "ok",
-   "lues": 847,
+   "lues": 846,
    "titres_retenus": 0
   },
   "Figma (greenhouse)": {
@@ -87,12 +87,12 @@
   },
   "Robinhood (greenhouse)": {
    "statut": "ok",
-   "lues": 182,
+   "lues": 179,
    "titres_retenus": 0
   },
   "Brex (greenhouse)": {
    "statut": "ok",
-   "lues": 262,
+   "lues": 260,
    "titres_retenus": 0
   },
   "Lyft (greenhouse)": {
@@ -102,7 +102,7 @@
   },
   "Pinterest (greenhouse)": {
    "statut": "ok",
-   "lues": 144,
+   "lues": 145,
    "titres_retenus": 0
   },
   "Dropbox (greenhouse)": {
@@ -122,12 +122,12 @@
   },
   "Twilio (greenhouse)": {
    "statut": "ok",
-   "lues": 102,
+   "lues": 103,
    "titres_retenus": 1
   },
   "Okta (greenhouse)": {
    "statut": "ok",
-   "lues": 360,
+   "lues": 358,
    "titres_retenus": 1
   },
   "MongoDB (greenhouse)": {
@@ -162,7 +162,7 @@
   },
   "Toast (greenhouse)": {
    "statut": "ok",
-   "lues": 293,
+   "lues": 294,
    "titres_retenus": 1
   },
   "Gusto (greenhouse)": {
@@ -187,7 +187,7 @@
   },
   "Samsara (greenhouse)": {
    "statut": "ok",
-   "lues": 298,
+   "lues": 291,
    "titres_retenus": 1
   },
   "Monzo (greenhouse)": {
@@ -388,7 +388,7 @@
   },
   "Harvey (ashby)": {
    "statut": "ok",
-   "lues": 367,
+   "lues": 366,
    "titres_retenus": 3
   },
   "Cohere (ashby)": {
@@ -433,12 +433,12 @@
   },
   "Delivery Hero (smartrecruiters)": {
    "statut": "ok",
-   "lues": 1206,
+   "lues": 1205,
    "titres_retenus": 3
   },
   "Ubisoft (smartrecruiters)": {
    "statut": "ok",
-   "lues": 148,
+   "lues": 142,
    "titres_retenus": 0
   },
   "OneTrack.AI (workable)": {
@@ -462,7 +462,7 @@
   "Salesforce (workday)": {
    "statut": "ok",
    "lues": 184,
-   "titres_retenus": 1
+   "titres_retenus": 0
   },
   "Adobe (workday)": {
    "statut": "erreur",
