@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T13:31:22+00:00",
+ "maj": "2026-12-08T14:29:40+00:00",
  "rejets": [
   {
    "titre": "Finance & Strategy Analyst",
@@ -60,6 +60,14 @@
   {
    "titre": "Finance & Strategy, Deal Strategy",
    "entreprise": "Anthropic",
+   "lieu": "San Francisco, CA | New York City, NY; US",
+   "raison": "7 ans d'expérience demandés",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358090008",
+   "source": "greenhouse"
+  },
+  {
+   "titre": "Finance & Strategy, Deal Strategy",
+   "entreprise": "Anthropic",
    "lieu": "Dublin, IE",
    "raison": "7 ans d'expérience demandés",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5437933008",
@@ -71,14 +79,6 @@
    "lieu": "London, UK; IE",
    "raison": "7 ans d'expérience demandés",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5433843008",
-   "source": "greenhouse"
-  },
-  {
-   "titre": "Finance & Strategy, Deal Strategy",
-   "entreprise": "Anthropic",
-   "lieu": "San Francisco, CA | New York City, NY; US",
-   "raison": "7 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358090008",
    "source": "greenhouse"
   },
   {
@@ -95,6 +95,14 @@
    "lieu": "Seoul, South Korea; KR",
    "raison": "10 ans d'expérience demandés",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5079133008",
+   "source": "greenhouse"
+  },
+  {
+   "titre": "Product Finance & Strategy, Claude Platform, Forecasting & Rhythms",
+   "entreprise": "Anthropic",
+   "lieu": "San Francisco, CA; US",
+   "raison": "8 ans d'expérience demandés",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358096008",
    "source": "greenhouse"
   },
   {
@@ -180,17 +188,17 @@
   {
    "titre": "Chief of Staff, Global Sales",
    "entreprise": "Reddit",
-   "lieu": "London, United Kingdom; London, England, United Kingdom; New York, NY, United States",
+   "lieu": "New York City, NY; London, England, United Kingdom; New York, NY, United States",
    "raison": "10 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/8249259",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8187521",
    "source": "greenhouse"
   },
   {
    "titre": "Chief of Staff, Global Sales",
    "entreprise": "Reddit",
-   "lieu": "New York City, NY; London, England, United Kingdom; New York, NY, United States",
+   "lieu": "London, United Kingdom; London, England, United Kingdom; New York, NY, United States",
    "raison": "10 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/8187521",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8249259",
    "source": "greenhouse"
   },
   {
