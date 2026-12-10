@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T16:49:16+00:00",
+ "maj": "2026-12-10T18:16:53+00:00",
  "rejets": [
   {
    "titre": "Finance & Strategy Analyst",
@@ -68,17 +68,17 @@
   {
    "titre": "Finance & Strategy, Deal Strategy",
    "entreprise": "Anthropic",
-   "lieu": "San Francisco, CA | New York City, NY; US",
+   "lieu": "Dublin, IE",
    "raison": "7 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358090008",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5437933008",
    "source": "greenhouse"
   },
   {
    "titre": "Finance & Strategy, Deal Strategy",
    "entreprise": "Anthropic",
-   "lieu": "Dublin, IE",
+   "lieu": "San Francisco, CA | New York City, NY; US",
    "raison": "7 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5437933008",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358090008",
    "source": "greenhouse"
   },
   {
@@ -204,17 +204,17 @@
   {
    "titre": "Chief of Staff, Global Sales",
    "entreprise": "Reddit",
-   "lieu": "London, United Kingdom; London, England, United Kingdom; New York, NY, United States",
+   "lieu": "New York City, NY; London, England, United Kingdom; New York, NY, United States",
    "raison": "10 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/8249259",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8187521",
    "source": "greenhouse"
   },
   {
    "titre": "Chief of Staff, Global Sales",
    "entreprise": "Reddit",
-   "lieu": "New York City, NY; London, England, United Kingdom; New York, NY, United States",
+   "lieu": "London, United Kingdom; London, England, United Kingdom; New York, NY, United States",
    "raison": "10 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/8187521",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8249259",
    "source": "greenhouse"
   },
   {
@@ -280,14 +280,6 @@
    "raison": "conseil IT ou digital",
    "url": "https://job-boards.greenhouse.io/clearviewhealthcarepartners/jobs/5502142008",
    "source": "greenhouse"
-  },
-  {
-   "titre": "Praktikum Go-To-Market-Strategy & Product Strategy (x/f/m)",
-   "entreprise": "Doctolib",
-   "lieu": "Berlin; Germany",
-   "raison": "annonce rédigée en allemand",
-   "url": "https://jobs.ashbyhq.com/doctolib/53516e09-8f7e-4aeb-a2d7-fe6b6d99b354",
-   "source": "ashby"
   },
   {
    "titre": "Strategy & Operations Programs, Support",
@@ -378,6 +370,14 @@
    "source": "ashby"
   },
   {
+   "titre": "Strategic Finance, B2B Partnerships & Marketplace",
+   "entreprise": "OpenAI",
+   "lieu": "San Francisco; United States",
+   "raison": "8 ans d'expérience demandés",
+   "url": "https://jobs.ashbyhq.com/openai/588ed38f-cdd8-49aa-9a1e-c4a44cf35285",
+   "source": "ashby"
+  },
+  {
    "titre": "GTM Strategy & Operations",
    "entreprise": "Harvey",
    "lieu": "New York; USA",
@@ -394,12 +394,12 @@
    "source": "ashby"
   },
   {
-   "titre": "GTM Strategy & Ops EMEA (London)",
-   "entreprise": "Clay",
-   "lieu": "London; United Kingdom",
-   "raison": "8 ans d'expérience demandés",
-   "url": "https://jobs.ashbyhq.com/claylabs/2a4fb582-dd2a-476c-ae9d-542710640218",
-   "source": "ashby"
+   "titre": "Market & Competitive Intelligence Manager_DM/M",
+   "entreprise": "Bosch Group",
+   "lieu": "Bengaluru, IN",
+   "raison": "10 ans d'expérience demandés",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166369009",
+   "source": "smartrecruiters"
   },
   {
    "titre": "Bosch Management Consulting Innovation: Consultant, Go-to-Market Practice (f/m/div)",
@@ -407,14 +407,6 @@
    "lieu": "Gerlingen, BW, DE",
    "raison": "langue exigée : Allemand",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166219056",
-   "source": "smartrecruiters"
-  },
-  {
-   "titre": "Pflichtpraktikum in der Unternehmensstrategie",
-   "entreprise": "Bosch Group",
-   "lieu": "Stuttgart, BW, DE",
-   "raison": "annonce rédigée en allemand",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162242480",
    "source": "smartrecruiters"
   },
   {
@@ -471,14 +463,6 @@
    "lieu": "Leinfelden-Echterdingen, BW, DE",
    "raison": "annonce rédigée en allemand",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161286319",
-   "source": "smartrecruiters"
-  },
-  {
-   "titre": "Praktikum Strategischer Einkauf",
-   "entreprise": "Bosch Group",
-   "lieu": "Leinfelden-Echterdingen, BW, DE",
-   "raison": "annonce rédigée en allemand",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159591390",
    "source": "smartrecruiters"
   },
   {
