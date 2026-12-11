@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T18:16:53+00:00",
+ "maj": "2026-12-11T19:38:45+00:00",
  "rejets": [
   {
    "titre": "Finance & Strategy Analyst",
@@ -63,6 +63,14 @@
    "lieu": "San Francisco, CA | New York City, NY; US",
    "raison": "8 ans d'expérience demandés",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5485582008",
+   "source": "greenhouse"
+  },
+  {
+   "titre": "Finance & Strategy, Datacenters",
+   "entreprise": "Anthropic",
+   "lieu": "San Francisco, CA | New York City, NY; US",
+   "raison": "7 ans d'expérience demandés",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5107489008",
    "source": "greenhouse"
   },
   {
@@ -204,17 +212,17 @@
   {
    "titre": "Chief of Staff, Global Sales",
    "entreprise": "Reddit",
-   "lieu": "New York City, NY; London, England, United Kingdom; New York, NY, United States",
+   "lieu": "London, United Kingdom; London, England, United Kingdom; New York, NY, United States",
    "raison": "10 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/8187521",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8249259",
    "source": "greenhouse"
   },
   {
    "titre": "Chief of Staff, Global Sales",
    "entreprise": "Reddit",
-   "lieu": "London, United Kingdom; London, England, United Kingdom; New York, NY, United States",
+   "lieu": "New York City, NY; London, England, United Kingdom; New York, NY, United States",
    "raison": "10 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/8249259",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8187521",
    "source": "greenhouse"
   },
   {
@@ -322,7 +330,7 @@
    "source": "ashby"
   },
   {
-   "titre": "GTM Strategy & Operations, Professional Services",
+   "titre": "GTM Strategy & Operations, Technical Success",
    "entreprise": "OpenAI",
    "lieu": "San Francisco; United States",
    "raison": "8 ans d'expérience demandés",
@@ -472,6 +480,22 @@
    "raison": "4 ans d'expérience demandés",
    "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000165302309",
    "source": "smartrecruiters"
+  },
+  {
+   "titre": "Solution Builder (Strategic Builder)",
+   "entreprise": "Salesforce",
+   "lieu": "India - Gurgaon",
+   "raison": "5 ans d'expérience demandés",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Solution-Builder--Strategic-Builder-_JR371415",
+   "source": "workday"
+  },
+  {
+   "titre": "Solutions Builder (Strategic Builder)",
+   "entreprise": "Salesforce",
+   "lieu": "India - Bangalore; India - Mumbai; India - Gurgaon",
+   "raison": "5 ans d'expérience demandés",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Strategic-Builder_JR362385-1",
+   "source": "workday"
   },
   {
    "titre": "AI Strategy & Data Transformation",
