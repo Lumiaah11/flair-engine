@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-11T19:38:45+00:00",
+ "maj": "2026-12-12T18:18:12+00:00",
  "compteurs": {
-  "sources_ok": 128,
-  "sources_en_erreur": 16,
-  "titres_retenus": 163,
-  "offres_gardees": 158,
-  "nouvelles": 2,
-  "offres_lues": 18667
+  "sources_ok": 127,
+  "sources_en_erreur": 17,
+  "titres_retenus": 164,
+  "offres_gardees": 157,
+  "nouvelles": 4,
+  "offres_lues": 18537
  },
  "rejets_par_raison": {
   "5 ans d'expérience demandés": 15,
@@ -27,42 +27,42 @@
  "sources": {
   "Stripe (greenhouse)": {
    "statut": "ok",
-   "lues": 729,
+   "lues": 734,
    "titres_retenus": 9
   },
   "Airbnb (greenhouse)": {
    "statut": "ok",
-   "lues": 176,
+   "lues": 179,
    "titres_retenus": 0
   },
   "Anthropic (greenhouse)": {
    "statut": "ok",
-   "lues": 709,
+   "lues": 718,
    "titres_retenus": 15
   },
   "Datadog (greenhouse)": {
    "statut": "ok",
-   "lues": 403,
+   "lues": 405,
    "titres_retenus": 0
   },
   "Databricks (greenhouse)": {
    "statut": "ok",
-   "lues": 808,
+   "lues": 802,
    "titres_retenus": 0
   },
   "Figma (greenhouse)": {
    "statut": "ok",
-   "lues": 149,
+   "lues": 147,
    "titres_retenus": 2
   },
   "Coinbase (greenhouse)": {
    "statut": "ok",
-   "lues": 245,
+   "lues": 243,
    "titres_retenus": 2
   },
   "Cloudflare (greenhouse)": {
    "statut": "ok",
-   "lues": 550,
+   "lues": 551,
    "titres_retenus": 0
   },
   "Scale AI (greenhouse)": {
@@ -78,7 +78,7 @@
   "DoorDash (greenhouse)": {
    "statut": "ok",
    "lues": 401,
-   "titres_retenus": 18
+   "titres_retenus": 17
   },
   "Adyen (greenhouse)": {
    "statut": "ok",
@@ -97,17 +97,17 @@
   },
   "Lyft (greenhouse)": {
    "statut": "ok",
-   "lues": 144,
+   "lues": 147,
    "titres_retenus": 0
   },
   "Pinterest (greenhouse)": {
    "statut": "ok",
-   "lues": 129,
+   "lues": 130,
    "titres_retenus": 0
   },
   "Dropbox (greenhouse)": {
    "statut": "ok",
-   "lues": 94,
+   "lues": 91,
    "titres_retenus": 0
   },
   "Asana (greenhouse)": {
@@ -117,12 +117,12 @@
   },
   "GitLab (greenhouse)": {
    "statut": "ok",
-   "lues": 228,
+   "lues": 229,
    "titres_retenus": 0
   },
   "Twilio (greenhouse)": {
    "statut": "ok",
-   "lues": 109,
+   "lues": 111,
    "titres_retenus": 1
   },
   "Okta (greenhouse)": {
@@ -132,7 +132,7 @@
   },
   "MongoDB (greenhouse)": {
    "statut": "ok",
-   "lues": 451,
+   "lues": 450,
    "titres_retenus": 0
   },
   "Discord (greenhouse)": {
@@ -142,7 +142,7 @@
   },
   "Reddit (greenhouse)": {
    "statut": "ok",
-   "lues": 181,
+   "lues": 183,
    "titres_retenus": 2
   },
   "Instacart (greenhouse)": {
@@ -157,12 +157,12 @@
   },
   "Affirm (greenhouse)": {
    "statut": "ok",
-   "lues": 220,
+   "lues": 222,
    "titres_retenus": 0
   },
   "Toast (greenhouse)": {
    "statut": "ok",
-   "lues": 270,
+   "lues": 268,
    "titres_retenus": 2
   },
   "Gusto (greenhouse)": {
@@ -187,7 +187,7 @@
   },
   "Samsara (greenhouse)": {
    "statut": "ok",
-   "lues": 314,
+   "lues": 316,
    "titres_retenus": 1
   },
   "Monzo (greenhouse)": {
@@ -211,7 +211,7 @@
   },
   "Dataiku (greenhouse)": {
    "statut": "ok",
-   "lues": 30,
+   "lues": 31,
    "titres_retenus": 0
   },
   "Contentsquare (lever)": {
@@ -226,22 +226,22 @@
   },
   "Squarespace (greenhouse)": {
    "statut": "ok",
-   "lues": 23,
+   "lues": 22,
    "titres_retenus": 0
   },
   "SoFi (greenhouse)": {
    "statut": "ok",
-   "lues": 59,
+   "lues": 60,
    "titres_retenus": 0
   },
   "Bridgewater Associates (greenhouse)": {
    "statut": "ok",
-   "lues": 18,
+   "lues": 17,
    "titres_retenus": 0
   },
   "General Atlantic (greenhouse)": {
    "statut": "ok",
-   "lues": 12,
+   "lues": 14,
    "titres_retenus": 0
   },
   "Andreessen Horowitz (greenhouse)": {
@@ -266,7 +266,7 @@
   },
   "Prophet (greenhouse)": {
    "statut": "ok",
-   "lues": 15,
+   "lues": 17,
    "titres_retenus": 2
   },
   "ClearView Healthcare Partners (greenhouse)": {
@@ -290,7 +290,7 @@
   },
   "Zoox (lever)": {
    "statut": "ok",
-   "lues": 256,
+   "lues": 259,
    "titres_retenus": 0
   },
   "Doctolib (ashby)": {
@@ -338,12 +338,12 @@
   },
   "OpenAI (ashby)": {
    "statut": "ok",
-   "lues": 904,
+   "lues": 905,
    "titres_retenus": 13
   },
   "Ramp (ashby)": {
    "statut": "ok",
-   "lues": 184,
+   "lues": 185,
    "titres_retenus": 2
   },
   "Notion (ashby)": {
@@ -358,7 +358,7 @@
   },
   "ElevenLabs (ashby)": {
    "statut": "ok",
-   "lues": 83,
+   "lues": 84,
    "titres_retenus": 0
   },
   "Deel (ashby)": {
@@ -368,7 +368,7 @@
   },
   "Linear (ashby)": {
    "statut": "ok",
-   "lues": 31,
+   "lues": 30,
    "titres_retenus": 0
   },
   "Vercel (ashby)": {
@@ -388,12 +388,12 @@
   },
   "Harvey (ashby)": {
    "statut": "ok",
-   "lues": 340,
+   "lues": 337,
    "titres_retenus": 2
   },
   "Cohere (ashby)": {
    "statut": "ok",
-   "lues": 114,
+   "lues": 116,
    "titres_retenus": 0
   },
   "Mercury (ashby)": {
@@ -403,7 +403,7 @@
   },
   "Sierra (ashby)": {
    "statut": "ok",
-   "lues": 198,
+   "lues": 201,
    "titres_retenus": 2
   },
   "EliseAI (ashby)": {
@@ -433,7 +433,7 @@
   },
   "Delivery Hero (smartrecruiters)": {
    "statut": "ok",
-   "lues": 1216,
+   "lues": 1214,
    "titres_retenus": 4
   },
   "Ubisoft (smartrecruiters)": {
@@ -465,9 +465,8 @@
    "titres_retenus": 2
   },
   "Adobe (workday)": {
-   "statut": "ok",
-   "lues": 150,
-   "titres_retenus": 0
+   "statut": "erreur",
+   "message": "RetryError: HTTPSConnectionPool(host='adobe.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/adobe/external_experienced/jobs (Caused by ResponseError('too many 429 e"
   },
   "NVIDIA (workday)": {
    "statut": "erreur",
@@ -548,7 +547,7 @@
   },
   "Malt (lever)": {
    "statut": "ok",
-   "lues": 26,
+   "lues": 27,
    "titres_retenus": 0
   },
   "360Learning (lever)": {
@@ -668,7 +667,7 @@
   },
   "Accor (smartrecruiters)": {
    "statut": "ok",
-   "lues": 159,
+   "lues": 157,
    "titres_retenus": 0
   },
   "Devoteam (smartrecruiters)": {
@@ -678,7 +677,7 @@
   },
   "Coface (smartrecruiters)": {
    "statut": "ok",
-   "lues": 285,
+   "lues": 281,
    "titres_retenus": 0
   },
   "Saint-Gobain (smartrecruiters)": {
@@ -731,18 +730,18 @@
   "listes_html": {
    "statut": "ok",
    "lues": 50,
-   "titres_retenus": 5,
+   "titres_retenus": 4,
    "debug": {
     "iagora": [
-     "fiche sans entreprise, extrait 'arket. <br />\\n<br />\\nThe role of the Markets Analyst is to deeply understand the Electronics Market (Logic, Memory, Analog, O-S-D, Flat Panel Display, Photovoltaic), including trends of semiconductor company investment, technologies, and end-user markets. <br />\\n<br />\\nThis knowledge will be used to prepare and synthesize analysis for executives within the group as well as other internal stakeholders for decision making.<br />\\n<br />\\n職務内容<br />\\n<br />\\n1. MARKET TRENDS <br />\\n- Prepare quarterly '",
-     "pages lues : 2, fiches ouvertes : 5, avec entreprise : 0"
+     "fiche sans entreprise, extrait '({});</script>\\n</div>\\n\\t<div class=\"grayline tablet-up\"></div>\\n\\t\\n\\t<table class=\"jobspecs\" cellpadding=\"2\" cellspacing=\"0\" border=\"0\">\\n\\t<tr>\\n\\t<th scope=\"row\" class=\"spec\">Source:</th>\\n\\t<td class=\"desc\">Company website</td>\\n</tr>\\n\\n<tr>\\n\\t<th scope=\"row\" class=\"spec\">Posted&nbsp;on:</th>\\n\\t<td class=\"desc\">\\n\\t\\t12&nbsp;Dec&nbsp;2026\\t</td>\\n</tr>\\n\\n<tr>\\n\\t<th scope=\"row\" class=\"spec\">Type of offer:</th>\\n\\t<td class=\"desc\">V.I.E. (French international internship)</td>\\n</tr>\\n\\n<tr>\\n\\t<th scope=\"row\" class=\"spec\"'",
+     "pages lues : 2, fiches ouvertes : 4, avec entreprise : 0"
     ]
    }
   },
   "service_public": {
    "statut": "ok",
-   "lues": 79,
-   "titres_retenus": 6
+   "lues": 78,
+   "titres_retenus": 9
   }
  }
 }
