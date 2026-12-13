@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-12T18:18:12+00:00",
+ "maj": "2026-12-13T17:49:44+00:00",
  "compteurs": {
-  "sources_ok": 127,
-  "sources_en_erreur": 17,
-  "titres_retenus": 164,
-  "offres_gardees": 157,
-  "nouvelles": 4,
-  "offres_lues": 18537
+  "sources_ok": 128,
+  "sources_en_erreur": 16,
+  "titres_retenus": 166,
+  "offres_gardees": 158,
+  "nouvelles": 3,
+  "offres_lues": 18684
  },
  "rejets_par_raison": {
   "5 ans d'expérience demandés": 15,
@@ -27,7 +27,7 @@
  "sources": {
   "Stripe (greenhouse)": {
    "statut": "ok",
-   "lues": 734,
+   "lues": 731,
    "titres_retenus": 9
   },
   "Airbnb (greenhouse)": {
@@ -57,12 +57,12 @@
   },
   "Coinbase (greenhouse)": {
    "statut": "ok",
-   "lues": 243,
+   "lues": 245,
    "titres_retenus": 2
   },
   "Cloudflare (greenhouse)": {
    "statut": "ok",
-   "lues": 551,
+   "lues": 553,
    "titres_retenus": 0
   },
   "Scale AI (greenhouse)": {
@@ -77,7 +77,7 @@
   },
   "DoorDash (greenhouse)": {
    "statut": "ok",
-   "lues": 401,
+   "lues": 400,
    "titres_retenus": 17
   },
   "Adyen (greenhouse)": {
@@ -87,12 +87,12 @@
   },
   "Robinhood (greenhouse)": {
    "statut": "ok",
-   "lues": 188,
+   "lues": 187,
    "titres_retenus": 0
   },
   "Brex (greenhouse)": {
    "statut": "ok",
-   "lues": 285,
+   "lues": 288,
    "titres_retenus": 0
   },
   "Lyft (greenhouse)": {
@@ -107,7 +107,7 @@
   },
   "Dropbox (greenhouse)": {
    "statut": "ok",
-   "lues": 91,
+   "lues": 89,
    "titres_retenus": 0
   },
   "Asana (greenhouse)": {
@@ -127,7 +127,7 @@
   },
   "Okta (greenhouse)": {
    "statut": "ok",
-   "lues": 343,
+   "lues": 342,
    "titres_retenus": 1
   },
   "MongoDB (greenhouse)": {
@@ -187,12 +187,12 @@
   },
   "Samsara (greenhouse)": {
    "statut": "ok",
-   "lues": 316,
+   "lues": 315,
    "titres_retenus": 1
   },
   "Monzo (greenhouse)": {
    "statut": "ok",
-   "lues": 66,
+   "lues": 65,
    "titres_retenus": 0
   },
   "N26 (greenhouse)": {
@@ -206,7 +206,7 @@
   },
   "Celonis (greenhouse)": {
    "statut": "ok",
-   "lues": 249,
+   "lues": 250,
    "titres_retenus": 1
   },
   "Dataiku (greenhouse)": {
@@ -338,7 +338,7 @@
   },
   "OpenAI (ashby)": {
    "statut": "ok",
-   "lues": 905,
+   "lues": 904,
    "titres_retenus": 13
   },
   "Ramp (ashby)": {
@@ -358,7 +358,7 @@
   },
   "ElevenLabs (ashby)": {
    "statut": "ok",
-   "lues": 84,
+   "lues": 83,
    "titres_retenus": 0
   },
   "Deel (ashby)": {
@@ -388,12 +388,12 @@
   },
   "Harvey (ashby)": {
    "statut": "ok",
-   "lues": 337,
+   "lues": 335,
    "titres_retenus": 2
   },
   "Cohere (ashby)": {
    "statut": "ok",
-   "lues": 116,
+   "lues": 117,
    "titres_retenus": 0
   },
   "Mercury (ashby)": {
@@ -408,8 +408,8 @@
   },
   "EliseAI (ashby)": {
    "statut": "ok",
-   "lues": 116,
-   "titres_retenus": 7
+   "lues": 118,
+   "titres_retenus": 9
   },
   "Clay (ashby)": {
    "statut": "ok",
@@ -465,8 +465,9 @@
    "titres_retenus": 2
   },
   "Adobe (workday)": {
-   "statut": "erreur",
-   "message": "RetryError: HTTPSConnectionPool(host='adobe.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/adobe/external_experienced/jobs (Caused by ResponseError('too many 429 e"
+   "statut": "ok",
+   "lues": 149,
+   "titres_retenus": 0
   },
   "NVIDIA (workday)": {
    "statut": "erreur",
@@ -577,7 +578,7 @@
   },
   "Heetch (lever)": {
    "statut": "ok",
-   "lues": 30,
+   "lues": 31,
    "titres_retenus": 0
   },
   "Didomi (lever)": {
@@ -733,7 +734,7 @@
    "titres_retenus": 4,
    "debug": {
     "iagora": [
-     "fiche sans entreprise, extrait '({});</script>\\n</div>\\n\\t<div class=\"grayline tablet-up\"></div>\\n\\t\\n\\t<table class=\"jobspecs\" cellpadding=\"2\" cellspacing=\"0\" border=\"0\">\\n\\t<tr>\\n\\t<th scope=\"row\" class=\"spec\">Source:</th>\\n\\t<td class=\"desc\">Company website</td>\\n</tr>\\n\\n<tr>\\n\\t<th scope=\"row\" class=\"spec\">Posted&nbsp;on:</th>\\n\\t<td class=\"desc\">\\n\\t\\t12&nbsp;Dec&nbsp;2026\\t</td>\\n</tr>\\n\\n<tr>\\n\\t<th scope=\"row\" class=\"spec\">Type of offer:</th>\\n\\t<td class=\"desc\">V.I.E. (French international internship)</td>\\n</tr>\\n\\n<tr>\\n\\t<th scope=\"row\" class=\"spec\"'",
+     "fiche sans entreprise, extrait '({});</script>\\n</div>\\n\\t<div class=\"grayline tablet-up\"></div>\\n\\t\\n\\t<table class=\"jobspecs\" cellpadding=\"2\" cellspacing=\"0\" border=\"0\">\\n\\t<tr>\\n\\t<th scope=\"row\" class=\"spec\">Source:</th>\\n\\t<td class=\"desc\">Company website</td>\\n</tr>\\n\\n<tr>\\n\\t<th scope=\"row\" class=\"spec\">Posted&nbsp;on:</th>\\n\\t<td class=\"desc\">\\n\\t\\t12&nbsp;Dec&nbsp;2026 (verified\\t\\t\\t13&nbsp;Dec&nbsp;2026)\\t</td>\\n</tr>\\n\\n<tr>\\n\\t<th scope=\"row\" class=\"spec\">Type of offer:</th>\\n\\t<td class=\"desc\">V.I.E. (French international internship)</td>\\n</tr>\\n'",
      "pages lues : 2, fiches ouvertes : 4, avec entreprise : 0"
     ]
    }
