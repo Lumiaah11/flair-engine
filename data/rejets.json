@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T17:49:44+00:00",
+ "maj": "2026-12-14T19:22:06+00:00",
  "rejets": [
   {
    "titre": "Finance & Strategy Analyst",
@@ -76,17 +76,17 @@
   {
    "titre": "Finance & Strategy, Deal Strategy",
    "entreprise": "Anthropic",
-   "lieu": "San Francisco, CA | New York City, NY; US",
+   "lieu": "Dublin, IE",
    "raison": "7 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358090008",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5437933008",
    "source": "greenhouse"
   },
   {
    "titre": "Finance & Strategy, Deal Strategy",
    "entreprise": "Anthropic",
-   "lieu": "Dublin, IE",
+   "lieu": "San Francisco, CA | New York City, NY; US",
    "raison": "7 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5437933008",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358090008",
    "source": "greenhouse"
   },
   {
@@ -119,14 +119,6 @@
    "lieu": "San Francisco, CA; US",
    "raison": "8 ans d'expérience demandés",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358096008",
-   "source": "greenhouse"
-  },
-  {
-   "titre": "Public Policy, Strategic Advisory",
-   "entreprise": "Anthropic",
-   "lieu": "San Francisco, CA; Washington, DC; US",
-   "raison": "8 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5473110008",
    "source": "greenhouse"
   },
   {
@@ -212,17 +204,17 @@
   {
    "titre": "Chief of Staff, Global Sales",
    "entreprise": "Reddit",
-   "lieu": "New York City, NY; London, England, United Kingdom; New York, NY, United States",
+   "lieu": "London, United Kingdom; London, England, United Kingdom; New York, NY, United States",
    "raison": "10 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/8187521",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8249259",
    "source": "greenhouse"
   },
   {
    "titre": "Chief of Staff, Global Sales",
    "entreprise": "Reddit",
-   "lieu": "London, United Kingdom; London, England, United Kingdom; New York, NY, United States",
+   "lieu": "New York City, NY; London, England, United Kingdom; New York, NY, United States",
    "raison": "10 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/8249259",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8187521",
    "source": "greenhouse"
   },
   {
@@ -482,19 +474,27 @@
    "source": "smartrecruiters"
   },
   {
+   "titre": "Solution Builder (Strategic Builder)_MUM",
+   "entreprise": "Salesforce",
+   "lieu": "India - Mumbai",
+   "raison": "5 ans d'expérience demandés",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Mumbai/Solution-Builder--Strategic-Builder--MUM_JR371412",
+   "source": "workday"
+  },
+  {
+   "titre": "Strategic Account Growth Leader",
+   "entreprise": "Salesforce",
+   "lieu": "Australia - Melbourne; Australia - Sydney",
+   "raison": "10 ans d'expérience demandés",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Melbourne/Strategic-Account-Growth-Leader_JR369413",
+   "source": "workday"
+  },
+  {
    "titre": "Solution Builder (Strategic Builder)",
    "entreprise": "Salesforce",
    "lieu": "India - Gurgaon",
    "raison": "5 ans d'expérience demandés",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Solution-Builder--Strategic-Builder-_JR371415",
-   "source": "workday"
-  },
-  {
-   "titre": "Solutions Builder (Strategic Builder)",
-   "entreprise": "Salesforce",
-   "lieu": "India - Bangalore; India - Mumbai; India - Gurgaon",
-   "raison": "5 ans d'expérience demandés",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Strategic-Builder_JR362385-1",
    "source": "workday"
   },
   {
@@ -536,14 +536,6 @@
    "raison": "conseil IT ou digital",
    "url": "https://www.alixpartners.com/careers/8202043003?gh_jid=8202043003",
    "source": "greenhouse"
-  },
-  {
-   "titre": "Chief of Staff - CDI - Theodo Data & AI - Paris",
-   "entreprise": "Theodo",
-   "lieu": "Paris",
-   "raison": "6 ans d'expérience demandés",
-   "url": "https://jobs.lever.co/theodo/18c78a6b-00cd-48eb-a7f4-0d46212cf073",
-   "source": "lever"
   },
   {
    "titre": "Chief of Staff to the CTO",
