@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T19:22:06+00:00",
+ "maj": "2026-12-15T23:11:30+00:00",
  "rejets": [
   {
    "titre": "Finance & Strategy Analyst",
@@ -87,14 +87,6 @@
    "lieu": "San Francisco, CA | New York City, NY; US",
    "raison": "7 ans d'expérience demandés",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358090008",
-   "source": "greenhouse"
-  },
-  {
-   "titre": "Finance & Strategy, Deal Strategy",
-   "entreprise": "Anthropic",
-   "lieu": "London, UK; IE",
-   "raison": "7 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5433843008",
    "source": "greenhouse"
   },
   {
@@ -199,22 +191,6 @@
    "lieu": "Remote - Mexico",
    "raison": "7 ans d'expérience demandés",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8076981",
-   "source": "greenhouse"
-  },
-  {
-   "titre": "Chief of Staff, Global Sales",
-   "entreprise": "Reddit",
-   "lieu": "London, United Kingdom; London, England, United Kingdom; New York, NY, United States",
-   "raison": "10 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/8249259",
-   "source": "greenhouse"
-  },
-  {
-   "titre": "Chief of Staff, Global Sales",
-   "entreprise": "Reddit",
-   "lieu": "New York City, NY; London, England, United Kingdom; New York, NY, United States",
-   "raison": "10 ans d'expérience demandés",
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/8187521",
    "source": "greenhouse"
   },
   {
@@ -370,19 +346,27 @@
    "source": "ashby"
   },
   {
+   "titre": "GTM Strategy & Operations, Technical Success (AAA)",
+   "entreprise": "OpenAI",
+   "lieu": "San Francisco; New York City; United States",
+   "raison": "8 ans d'expérience demandés",
+   "url": "https://jobs.ashbyhq.com/openai/a2321d29-953b-4246-bdf3-f1e4168aa338",
+   "source": "ashby"
+  },
+  {
+   "titre": "GTM Strategy & Operations, Technical Success",
+   "entreprise": "OpenAI",
+   "lieu": "London, UK; United Kingdom",
+   "raison": "8 ans d'expérience demandés",
+   "url": "https://jobs.ashbyhq.com/openai/c7fb8105-f760-40a6-84dc-0a49f9ed93da",
+   "source": "ashby"
+  },
+  {
    "titre": "Strategic Finance, B2B Partnerships & Marketplace",
    "entreprise": "OpenAI",
    "lieu": "San Francisco; United States",
    "raison": "8 ans d'expérience demandés",
    "url": "https://jobs.ashbyhq.com/openai/588ed38f-cdd8-49aa-9a1e-c4a44cf35285",
-   "source": "ashby"
-  },
-  {
-   "titre": "GTM Strategy & Operations",
-   "entreprise": "Harvey",
-   "lieu": "New York; USA",
-   "raison": "4 ans d'expérience demandés",
-   "url": "https://jobs.ashbyhq.com/harvey/dd56ec18-3c16-42e0-89c1-2348b25c1a98",
    "source": "ashby"
   },
   {
@@ -392,6 +376,14 @@
    "raison": "6 ans d'expérience demandés",
    "url": "https://jobs.ashbyhq.com/harvey/0eeba998-e84a-4f37-a8f5-2ddd7399bd50",
    "source": "ashby"
+  },
+  {
+   "titre": "Junior Managers Program (Trainee) - Starte deine Leadership Journey im Bereich HR, Business und Strategy",
+   "entreprise": "Bosch Group",
+   "lieu": "Gerlingen, BW, DE",
+   "raison": "annonce rédigée en allemand",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167204379",
+   "source": "smartrecruiters"
   },
   {
    "titre": "Market & Competitive Intelligence Manager_DM/M",
@@ -415,14 +407,6 @@
    "lieu": "Abstatt, BW, DE",
    "raison": "annonce rédigée en allemand",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162073989",
-   "source": "smartrecruiters"
-  },
-  {
-   "titre": "Junior Managers Program (Trainee) - Starte deine Leadership Journey im Bereich HR, Business und Strategy",
-   "entreprise": "Bosch Group",
-   "lieu": "Gerlingen, BW, DE",
-   "raison": "annonce rédigée en allemand",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161504278",
    "source": "smartrecruiters"
   },
   {
@@ -482,22 +466,6 @@
    "source": "workday"
   },
   {
-   "titre": "Strategic Account Growth Leader",
-   "entreprise": "Salesforce",
-   "lieu": "Australia - Melbourne; Australia - Sydney",
-   "raison": "10 ans d'expérience demandés",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Melbourne/Strategic-Account-Growth-Leader_JR369413",
-   "source": "workday"
-  },
-  {
-   "titre": "Solution Builder (Strategic Builder)",
-   "entreprise": "Salesforce",
-   "lieu": "India - Gurgaon",
-   "raison": "5 ans d'expérience demandés",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Solution-Builder--Strategic-Builder-_JR371415",
-   "source": "workday"
-  },
-  {
    "titre": "AI Strategy & Data Transformation",
    "entreprise": "Artefact",
    "lieu": "Capital Tower, Boulevard Mly Youssef, Casablanca, Maroc",
@@ -551,14 +519,6 @@
    "lieu": "Paris; France",
    "raison": "5 ans d'expérience demandés",
    "url": "https://jobs.ashbyhq.com/pennylane/22ed6f0a-53de-4e98-87f7-200bd17a7a45",
-   "source": "ashby"
-  },
-  {
-   "titre": "Chief of Staff to the CEO",
-   "entreprise": "Voodoo",
-   "lieu": "Paris; France",
-   "raison": "6 ans d'expérience demandés",
-   "url": "https://jobs.ashbyhq.com/voodoo/045d86cf-73ec-4188-9e16-b611f71e5642",
    "source": "ashby"
   },
   {
