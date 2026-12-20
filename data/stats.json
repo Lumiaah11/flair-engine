@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-19T09:16:00+00:00",
+ "maj": "2026-12-20T09:25:50+00:00",
  "compteurs": {
   "sources_ok": 127,
   "sources_en_erreur": 17,
-  "titres_retenus": 164,
-  "offres_gardees": 163,
-  "nouvelles": 4,
-  "offres_lues": 18392
+  "titres_retenus": 165,
+  "offres_gardees": 162,
+  "nouvelles": 1,
+  "offres_lues": 18385
  },
  "rejets_par_raison": {
   "8 ans d'expérience demandés": 15,
@@ -37,7 +37,7 @@
   },
   "Anthropic (greenhouse)": {
    "statut": "ok",
-   "lues": 726,
+   "lues": 727,
    "titres_retenus": 15
   },
   "Datadog (greenhouse)": {
@@ -62,7 +62,7 @@
   },
   "Cloudflare (greenhouse)": {
    "statut": "ok",
-   "lues": 561,
+   "lues": 560,
    "titres_retenus": 0
   },
   "Scale AI (greenhouse)": {
@@ -77,17 +77,17 @@
   },
   "DoorDash (greenhouse)": {
    "statut": "ok",
-   "lues": 389,
+   "lues": 388,
    "titres_retenus": 14
   },
   "Adyen (greenhouse)": {
    "statut": "ok",
-   "lues": 206,
+   "lues": 207,
    "titres_retenus": 0
   },
   "Robinhood (greenhouse)": {
    "statut": "ok",
-   "lues": 214,
+   "lues": 215,
    "titres_retenus": 1
   },
   "Brex (greenhouse)": {
@@ -157,7 +157,7 @@
   },
   "Affirm (greenhouse)": {
    "statut": "ok",
-   "lues": 219,
+   "lues": 218,
    "titres_retenus": 0
   },
   "Toast (greenhouse)": {
@@ -290,7 +290,7 @@
   },
   "Zoox (lever)": {
    "statut": "ok",
-   "lues": 272,
+   "lues": 273,
    "titres_retenus": 0
   },
   "Doctolib (ashby)": {
@@ -309,7 +309,7 @@
   },
   "Alan (ashby)": {
    "statut": "ok",
-   "lues": 122,
+   "lues": 121,
    "titres_retenus": 1
   },
   "Back Market (ashby)": {
@@ -338,7 +338,7 @@
   },
   "OpenAI (ashby)": {
    "statut": "ok",
-   "lues": 908,
+   "lues": 904,
    "titres_retenus": 16
   },
   "Ramp (ashby)": {
@@ -348,7 +348,7 @@
   },
   "Notion (ashby)": {
    "statut": "ok",
-   "lues": 173,
+   "lues": 172,
    "titres_retenus": 2
   },
   "Perplexity (ashby)": {
@@ -482,7 +482,7 @@
   },
   "PwC (Strategy&) (workday)": {
    "statut": "erreur",
-   "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "message": "RetryError: HTTPSConnectionPool(host='pwc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/pwc/Global_Experienced_Careers/jobs (Caused by ResponseError('too many 429"
   },
   "Airbus (workday)": {
    "statut": "erreur",
@@ -612,7 +612,7 @@
   },
   "Dust (ashby)": {
    "statut": "ok",
-   "lues": 30,
+   "lues": 29,
    "titres_retenus": 0
   },
   "Photoroom (ashby)": {
@@ -667,7 +667,7 @@
   },
   "Accor (smartrecruiters)": {
    "statut": "ok",
-   "lues": 160,
+   "lues": 158,
    "titres_retenus": 0
   },
   "Devoteam (smartrecruiters)": {
@@ -740,8 +740,8 @@
   },
   "service_public": {
    "statut": "ok",
-   "lues": 76,
-   "titres_retenus": 9
+   "lues": 77,
+   "titres_retenus": 10
   }
  }
 }
