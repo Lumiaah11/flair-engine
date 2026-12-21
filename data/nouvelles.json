@@ -1,42 +1,6 @@
 {
- "maj": "2026-12-20T09:25:50+00:00",
- "date": "2026-12-20",
- "total": 1,
- "offres": [
-  {
-   "id": "3e64ccc860d4474e",
-   "source": "service_public",
-   "entreprise": "Communes",
-   "titre": "Délégué à la protection des données et à la stratégie d'ouverture des données (h/f)",
-   "lieu": "Seine Saint-Denis (93), France",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/delegue--a-la-protection-des-donnees-et-a-la-strategie-d-ouverture-des-donnees-hf-reference-O093261218001248/",
-   "publiee": "2026-12-18",
-   "pays_iso": "FR",
-   "vie": false,
-   "contrat": "CDD",
-   "teletravail": false,
-   "famille": "Stratégie corporate",
-   "pays": "France",
-   "zone": "France",
-   "code": "PAR",
-   "autorisation": "OK · France",
-   "annees_exp": null,
-   "langues_exigees": [],
-   "drapeaux": [
-    "Secteur public"
-   ],
-   "score_auto": 70,
-   "detail_score": {
-    "poste": 21,
-    "seniorite": 12,
-    "autorisation": 15,
-    "langues": 10,
-    "demarrage": 7,
-    "employeur": 5
-   },
-   "extrait": "Employeur : Communes\nDélégué à la protection des données et à la stratégie d'ouverture des données (F/H)Vous définissez et pilotez la stratégie de gestion et de gouvernance des données de la collectivité, en structurant les rôles, les processus et les outils nécessaires à leur protection, leur qualité et leur valorisation. Vous développez une approche transversale avec les directions métiers et la DSIM, animez un réseau de référents et accompagnez les services dans l'appropriation des bonnes pratiques liées à la donnée. Vous garantissez la mise en conformité de la collectivité, du CCAS et de la Caisse des écoles avec le RGPD et les réglementations applicables. À ce titre, vous accompagnez les directions dans l'identification des traitements, la tenue des registres, la gestion des demandes d'exercice des droits et le suivi des éventuelles violations de données. Vous conseillez la Direction générale et les services sur leurs obligations, proposez les plans d'action nécessaires et assurez les relations avec l'autorité de contrôle. Vous définissez et déployez la stratégie d'ouverture des données publiques (Open Data), en identifiant les données pouvant être publiées, en coordonnant…",
-   "premiere_vue": "2026-12-20",
-   "derniere_vue": "2026-12-20"
-  }
- ]
+ "maj": "2026-12-21T10:39:36+00:00",
+ "date": "2026-12-21",
+ "total": 0,
+ "offres": []
 }
