@@ -1,6 +1,110 @@
 {
- "maj": "2026-12-21T10:39:36+00:00",
- "date": "2026-12-21",
- "total": 0,
- "offres": []
+ "maj": "2026-12-22T10:17:28+00:00",
+ "date": "2026-12-22",
+ "total": 3,
+ "offres": [
+  {
+   "id": "5413ceab2d229663",
+   "source": "iagora",
+   "entreprise": "",
+   "titre": "Coordinateur Transformation Opérationnelle et Transport H/F - Singapour",
+   "lieu": "Singapour",
+   "url": "https://www.iagora.com/work/en/offer/VIE-singapore-environment/6717994",
+   "publiee": "",
+   "pays_iso": "SG",
+   "vie": true,
+   "contrat": "VIE",
+   "teletravail": false,
+   "famille": "Stratégie corporate",
+   "pays": "Singapour",
+   "zone": "Asie",
+   "code": "SG",
+   "autorisation": "OK · VIE",
+   "annees_exp": null,
+   "langues_exigees": [],
+   "drapeaux": [],
+   "score_auto": 72,
+   "detail_score": {
+    "poste": 20,
+    "seniorite": 12,
+    "autorisation": 15,
+    "langues": 10,
+    "demarrage": 7,
+    "employeur": 8
+   },
+   "extrait": "",
+   "premiere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-22"
+  },
+  {
+   "id": "31a888092609deae",
+   "source": "service_public",
+   "entreprise": "Conseils régionaux",
+   "titre": "Chef de projet stratégique bioéconomie - REGION GRAND EST",
+   "lieu": "Bas Rhin (67), France",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chef-de-projet-strategique-bioeconomie---region-grand-est-reference-O067261217000498/",
+   "publiee": "2026-12-17",
+   "pays_iso": "FR",
+   "vie": false,
+   "contrat": "CDD",
+   "teletravail": false,
+   "famille": "Stratégie corporate",
+   "pays": "France",
+   "zone": "France",
+   "code": "FR",
+   "autorisation": "OK · France",
+   "annees_exp": null,
+   "langues_exigees": [],
+   "drapeaux": [
+    "Secteur public"
+   ],
+   "score_auto": 58,
+   "detail_score": {
+    "poste": 9,
+    "seniorite": 12,
+    "autorisation": 15,
+    "langues": 10,
+    "demarrage": 7,
+    "employeur": 5
+   },
+   "extrait": "Employeur : Conseils régionaux\nLa Direction de l'Economie du Vivant est chargée de la conception, du pilotage et du déploiement des politiques régionales relatives à l'agriculture, à la viticulture, à l'alimentation, à la filière forêt-bois et à la bioéconomie.Le Service Nouvelles Valorisations s’inscrit en cohérence avec les enjeux et orientations de la stratégie Ambition 2030, avec 3 axes de politiques publiques (territoires résilients, ressources, valorisations d’avenir) et 4 enjeux (sécurité alimentaire, santé des sols air eau, sources de bioproduits, souveraineté énergétique).La volonté est de faire des nouvelles valorisations de la bioéconomie un enjeu majeur et levier de transition économique, agricole et écologique. S’inscrivant dans ces démarches, les orientations en matière de nouvelles valorisations sont les suivantes :- Structurer et développer les filières visées par les priorités de la stratégie Ambition 2030- Animer les partenariats interrégionaux et internationaux sur la bioéconomie- Développer les marchés applicatifs de la bioéconomie et accompagner la création de valeur sur le territoire- Sensibiliser tous les publics à la bioéconomieMissions du posteLa…",
+   "premiere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-22"
+  },
+  {
+   "id": "927ba7c4b8fb1822",
+   "source": "service_public",
+   "entreprise": "Conseils régionaux",
+   "titre": "Chargé de mission Suivi et évaluation des schémas stratégiques - Conseil Régional de Guadeloupe",
+   "lieu": "Guadeloupe (971), France",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-suivi-et-evaluation-des-schemas-strategiques---conseil-regional-de-guadeloupe-reference-O971261218002091/",
+   "publiee": "2026-12-18",
+   "pays_iso": "FR",
+   "vie": false,
+   "contrat": "CDD",
+   "teletravail": false,
+   "famille": "Stratégie corporate",
+   "pays": "France",
+   "zone": "France",
+   "code": "FR",
+   "autorisation": "OK · France",
+   "annees_exp": null,
+   "langues_exigees": [],
+   "drapeaux": [
+    "Secteur public"
+   ],
+   "score_auto": 58,
+   "detail_score": {
+    "poste": 9,
+    "seniorite": 12,
+    "autorisation": 15,
+    "langues": 10,
+    "demarrage": 7,
+    "employeur": 5
+   },
+   "extrait": "Employeur : Conseils régionaux\nDans le cadre de la préparation de la programmation européenne 2028-2034, la Région Guadeloupe recrute une Chargé(e) de mission suivi et évaluation des schémas stratégiques.Placé(e) sous l'autorité hiérarchique de la Direction générale des services et sous le pilotage fonctionnel de la Direction déléguée Europe, vous contribuerez à la définition et à la préparation des orientations stratégiques régionales relatives aux futures politiques et interventions européennes.Vous assurerez la coordination transversale des travaux de programmation, la mobilisation des directions et partenaires concernés ainsi que la préparation des analyses et propositions nécessaires aux arbitrages institutionnels.Vous participerez également à l'élaboration du chapitre régional du PPNR, à l'anticipation des modalités de mise en œuvre des futurs dispositifs européens et à leur articulation avec les priorités de développement du territoire guadeloupéen.Ce poste constitue une fonction d'expertise, de coordination et d'aide à la décision au service des orientations stratégiques de la collectivité.Consultez le détail complet de l'offre sur la page…",
+   "premiere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-22"
+  }
+ ]
 }

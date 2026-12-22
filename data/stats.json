@@ -1,20 +1,20 @@
 {
- "maj": "2026-12-21T10:39:36+00:00",
+ "maj": "2026-12-22T10:17:28+00:00",
  "compteurs": {
-  "sources_ok": 127,
-  "sources_en_erreur": 17,
-  "titres_retenus": 164,
-  "offres_gardees": 162,
-  "nouvelles": 0,
-  "offres_lues": 18302
+  "sources_ok": 126,
+  "sources_en_erreur": 18,
+  "titres_retenus": 165,
+  "offres_gardees": 164,
+  "nouvelles": 3,
+  "offres_lues": 18299
  },
  "rejets_par_raison": {
-  "8 ans d'expérience demandés": 15,
+  "8 ans d'expérience demandés": 14,
   "5 ans d'expérience demandés": 13,
+  "4 ans d'expérience demandés": 9,
   "7 ans d'expérience demandés": 8,
   "10 ans d'expérience demandés": 7,
-  "4 ans d'expérience demandés": 6,
-  "6 ans d'expérience demandés": 4,
+  "6 ans d'expérience demandés": 3,
   "conseil IT ou digital": 3,
   "annonce rédigée en allemand": 3,
   "langue exigée : Italien": 3,
@@ -27,27 +27,27 @@
  "sources": {
   "Stripe (greenhouse)": {
    "statut": "ok",
-   "lues": 735,
+   "lues": 731,
    "titres_retenus": 11
   },
   "Airbnb (greenhouse)": {
    "statut": "ok",
-   "lues": 186,
+   "lues": 195,
    "titres_retenus": 0
   },
   "Anthropic (greenhouse)": {
    "statut": "ok",
-   "lues": 723,
+   "lues": 732,
    "titres_retenus": 15
   },
   "Datadog (greenhouse)": {
    "statut": "ok",
-   "lues": 395,
+   "lues": 396,
    "titres_retenus": 0
   },
   "Databricks (greenhouse)": {
    "statut": "ok",
-   "lues": 742,
+   "lues": 728,
    "titres_retenus": 0
   },
   "Figma (greenhouse)": {
@@ -57,17 +57,17 @@
   },
   "Coinbase (greenhouse)": {
    "statut": "ok",
-   "lues": 221,
+   "lues": 219,
    "titres_retenus": 2
   },
   "Cloudflare (greenhouse)": {
    "statut": "ok",
-   "lues": 562,
+   "lues": 557,
    "titres_retenus": 0
   },
   "Scale AI (greenhouse)": {
    "statut": "ok",
-   "lues": 152,
+   "lues": 150,
    "titres_retenus": 0
   },
   "Duolingo (greenhouse)": {
@@ -77,8 +77,8 @@
   },
   "DoorDash (greenhouse)": {
    "statut": "ok",
-   "lues": 388,
-   "titres_retenus": 14
+   "lues": 386,
+   "titres_retenus": 13
   },
   "Adyen (greenhouse)": {
    "statut": "ok",
@@ -87,83 +87,83 @@
   },
   "Robinhood (greenhouse)": {
    "statut": "ok",
-   "lues": 214,
+   "lues": 216,
    "titres_retenus": 1
   },
   "Brex (greenhouse)": {
    "statut": "ok",
-   "lues": 278,
+   "lues": 283,
    "titres_retenus": 0
   },
   "Lyft (greenhouse)": {
    "statut": "ok",
-   "lues": 141,
+   "lues": 148,
    "titres_retenus": 0
   },
   "Pinterest (greenhouse)": {
    "statut": "ok",
-   "lues": 126,
+   "lues": 127,
    "titres_retenus": 0
   },
   "Dropbox (greenhouse)": {
    "statut": "ok",
-   "lues": 78,
+   "lues": 80,
    "titres_retenus": 2
   },
   "Asana (greenhouse)": {
    "statut": "ok",
-   "lues": 115,
+   "lues": 114,
    "titres_retenus": 1
   },
   "GitLab (greenhouse)": {
    "statut": "ok",
-   "lues": 229,
+   "lues": 230,
    "titres_retenus": 0
   },
   "Twilio (greenhouse)": {
    "statut": "ok",
-   "lues": 102,
+   "lues": 107,
    "titres_retenus": 1
   },
   "Okta (greenhouse)": {
    "statut": "ok",
-   "lues": 335,
+   "lues": 336,
    "titres_retenus": 1
   },
   "MongoDB (greenhouse)": {
    "statut": "ok",
-   "lues": 454,
+   "lues": 449,
    "titres_retenus": 1
   },
   "Discord (greenhouse)": {
    "statut": "ok",
-   "lues": 23,
+   "lues": 24,
    "titres_retenus": 1
   },
   "Reddit (greenhouse)": {
    "statut": "ok",
-   "lues": 175,
+   "lues": 174,
    "titres_retenus": 0
   },
   "Instacart (greenhouse)": {
    "statut": "ok",
-   "lues": 82,
+   "lues": 72,
    "titres_retenus": 0
   },
   "Chime (greenhouse)": {
    "statut": "ok",
-   "lues": 76,
+   "lues": 77,
    "titres_retenus": 2
   },
   "Affirm (greenhouse)": {
    "statut": "ok",
-   "lues": 217,
+   "lues": 210,
    "titres_retenus": 0
   },
   "Toast (greenhouse)": {
    "statut": "ok",
-   "lues": 307,
-   "titres_retenus": 1
+   "lues": 321,
+   "titres_retenus": 4
   },
   "Gusto (greenhouse)": {
    "statut": "ok",
@@ -172,12 +172,12 @@
   },
   "Flexport (greenhouse)": {
    "statut": "ok",
-   "lues": 224,
+   "lues": 227,
    "titres_retenus": 0
   },
   "Faire (greenhouse)": {
    "statut": "ok",
-   "lues": 69,
+   "lues": 70,
    "titres_retenus": 1
   },
   "Airtable (greenhouse)": {
@@ -187,17 +187,17 @@
   },
   "Samsara (greenhouse)": {
    "statut": "ok",
-   "lues": 308,
+   "lues": 318,
    "titres_retenus": 1
   },
   "Monzo (greenhouse)": {
    "statut": "ok",
-   "lues": 61,
+   "lues": 64,
    "titres_retenus": 0
   },
   "N26 (greenhouse)": {
    "statut": "ok",
-   "lues": 23,
+   "lues": 21,
    "titres_retenus": 0
   },
   "GetYourGuide (greenhouse)": {
@@ -206,12 +206,12 @@
   },
   "Celonis (greenhouse)": {
    "statut": "ok",
-   "lues": 248,
-   "titres_retenus": 1
+   "lues": 250,
+   "titres_retenus": 0
   },
   "Dataiku (greenhouse)": {
    "statut": "ok",
-   "lues": 35,
+   "lues": 34,
    "titres_retenus": 0
   },
   "Contentsquare (lever)": {
@@ -226,17 +226,17 @@
   },
   "Squarespace (greenhouse)": {
    "statut": "ok",
-   "lues": 20,
+   "lues": 27,
    "titres_retenus": 0
   },
   "SoFi (greenhouse)": {
    "statut": "ok",
-   "lues": 67,
+   "lues": 71,
    "titres_retenus": 0
   },
   "Bridgewater Associates (greenhouse)": {
    "statut": "ok",
-   "lues": 14,
+   "lues": 15,
    "titres_retenus": 0
   },
   "General Atlantic (greenhouse)": {
@@ -246,12 +246,12 @@
   },
   "Andreessen Horowitz (greenhouse)": {
    "statut": "ok",
-   "lues": 17,
+   "lues": 14,
    "titres_retenus": 0
   },
   "Point72 (greenhouse)": {
    "statut": "ok",
-   "lues": 200,
+   "lues": 197,
    "titres_retenus": 2
   },
   "ICONIQ (greenhouse)": {
@@ -290,12 +290,12 @@
   },
   "Zoox (lever)": {
    "statut": "ok",
-   "lues": 273,
+   "lues": 280,
    "titres_retenus": 0
   },
   "Doctolib (ashby)": {
    "statut": "ok",
-   "lues": 121,
+   "lues": 115,
    "titres_retenus": 0
   },
   "Aircall (lever)": {
@@ -309,17 +309,17 @@
   },
   "Alan (ashby)": {
    "statut": "ok",
-   "lues": 120,
+   "lues": 119,
    "titres_retenus": 1
   },
   "Back Market (ashby)": {
    "statut": "ok",
-   "lues": 25,
+   "lues": 24,
    "titres_retenus": 0
   },
   "Ledger (ashby)": {
    "statut": "ok",
-   "lues": 12,
+   "lues": 13,
    "titres_retenus": 0
   },
   "BlaBlaCar (lever)": {
@@ -333,22 +333,22 @@
   },
   "Coins.ph (lever)": {
    "statut": "ok",
-   "lues": 90,
+   "lues": 91,
    "titres_retenus": 0
   },
   "OpenAI (ashby)": {
    "statut": "ok",
-   "lues": 907,
+   "lues": 893,
    "titres_retenus": 16
   },
   "Ramp (ashby)": {
    "statut": "ok",
-   "lues": 183,
+   "lues": 181,
    "titres_retenus": 1
   },
   "Notion (ashby)": {
    "statut": "ok",
-   "lues": 172,
+   "lues": 176,
    "titres_retenus": 2
   },
   "Perplexity (ashby)": {
@@ -358,17 +358,16 @@
   },
   "ElevenLabs (ashby)": {
    "statut": "ok",
-   "lues": 84,
+   "lues": 79,
    "titres_retenus": 0
   },
   "Deel (ashby)": {
-   "statut": "ok",
-   "lues": 0,
-   "titres_retenus": 0
+   "statut": "erreur",
+   "message": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/deel?includeCompensation=true"
   },
   "Linear (ashby)": {
    "statut": "ok",
-   "lues": 32,
+   "lues": 33,
    "titres_retenus": 0
   },
   "Vercel (ashby)": {
@@ -378,22 +377,22 @@
   },
   "Synthesia (ashby)": {
    "statut": "ok",
-   "lues": 11,
+   "lues": 14,
    "titres_retenus": 0
   },
   "Pigment (lever)": {
    "statut": "ok",
-   "lues": 120,
+   "lues": 119,
    "titres_retenus": 1
   },
   "Harvey (ashby)": {
    "statut": "ok",
-   "lues": 319,
-   "titres_retenus": 1
+   "lues": 320,
+   "titres_retenus": 0
   },
   "Cohere (ashby)": {
    "statut": "ok",
-   "lues": 135,
+   "lues": 139,
    "titres_retenus": 0
   },
   "Mercury (ashby)": {
@@ -403,17 +402,17 @@
   },
   "Sierra (ashby)": {
    "statut": "ok",
-   "lues": 192,
+   "lues": 191,
    "titres_retenus": 2
   },
   "EliseAI (ashby)": {
    "statut": "ok",
-   "lues": 122,
+   "lues": 121,
    "titres_retenus": 11
   },
   "Clay (ashby)": {
    "statut": "ok",
-   "lues": 54,
+   "lues": 55,
    "titres_retenus": 4
   },
   "Visa (smartrecruiters)": {
@@ -428,17 +427,17 @@
   },
   "Bosch (smartrecruiters)": {
    "statut": "ok",
-   "lues": 1270,
+   "lues": 1268,
    "titres_retenus": 7
   },
   "Delivery Hero (smartrecruiters)": {
    "statut": "ok",
-   "lues": 1204,
+   "lues": 1200,
    "titres_retenus": 3
   },
   "Ubisoft (smartrecruiters)": {
    "statut": "ok",
-   "lues": 164,
+   "lues": 162,
    "titres_retenus": 0
   },
   "OneTrack.AI (workable)": {
@@ -507,7 +506,7 @@
   },
   "Algolia (greenhouse)": {
    "statut": "ok",
-   "lues": 25,
+   "lues": 21,
    "titres_retenus": 0
   },
   "Artefact (greenhouse)": {
@@ -532,7 +531,7 @@
   },
   "AlixPartners (greenhouse)": {
    "statut": "ok",
-   "lues": 147,
+   "lues": 150,
    "titres_retenus": 4
   },
   "DiliTrust (lever)": {
@@ -547,32 +546,32 @@
   },
   "Malt (lever)": {
    "statut": "ok",
-   "lues": 27,
+   "lues": 30,
    "titres_retenus": 0
   },
   "360Learning (lever)": {
    "statut": "ok",
-   "lues": 40,
+   "lues": 39,
    "titres_retenus": 0
   },
   "Brevo (lever)": {
    "statut": "ok",
-   "lues": 15,
+   "lues": 14,
    "titres_retenus": 0
   },
   "Agicap (lever)": {
    "statut": "ok",
-   "lues": 26,
+   "lues": 27,
    "titres_retenus": 0
   },
   "Younited (lever)": {
    "statut": "ok",
-   "lues": 11,
+   "lues": 9,
    "titres_retenus": 0
   },
   "Vestiaire Collective (lever)": {
    "statut": "ok",
-   "lues": 16,
+   "lues": 14,
    "titres_retenus": 0
   },
   "Heetch (lever)": {
@@ -582,17 +581,17 @@
   },
   "Didomi (lever)": {
    "statut": "ok",
-   "lues": 3,
+   "lues": 2,
    "titres_retenus": 0
   },
   "Theodo (lever)": {
    "statut": "ok",
-   "lues": 139,
+   "lues": 140,
    "titres_retenus": 0
   },
   "Pennylane (ashby)": {
    "statut": "ok",
-   "lues": 210,
+   "lues": 208,
    "titres_retenus": 2
   },
   "Voodoo (ashby)": {
@@ -607,12 +606,12 @@
   },
   "H Company (ashby)": {
    "statut": "ok",
-   "lues": 26,
+   "lues": 25,
    "titres_retenus": 0
   },
   "Dust (ashby)": {
    "statut": "ok",
-   "lues": 29,
+   "lues": 28,
    "titres_retenus": 0
   },
   "Photoroom (ashby)": {
@@ -627,7 +626,7 @@
   },
   "Owkin (ashby)": {
    "statut": "ok",
-   "lues": 8,
+   "lues": 7,
    "titres_retenus": 0
   },
   "Sorare (ashby)": {
@@ -642,7 +641,7 @@
   },
   "Exotec (workable)": {
    "statut": "ok",
-   "lues": 74,
+   "lues": 75,
    "titres_retenus": 0
   },
   "Withings (workable)": {
@@ -667,12 +666,12 @@
   },
   "Accor (smartrecruiters)": {
    "statut": "ok",
-   "lues": 158,
+   "lues": 159,
    "titres_retenus": 0
   },
   "Devoteam (smartrecruiters)": {
    "statut": "ok",
-   "lues": 914,
+   "lues": 909,
    "titres_retenus": 8
   },
   "Coface (smartrecruiters)": {
@@ -687,7 +686,7 @@
   },
   "Believe (smartrecruiters)": {
    "statut": "ok",
-   "lues": 36,
+   "lues": 33,
    "titres_retenus": 0
   },
   "LVMH (smartrecruiters)": {
@@ -730,11 +729,11 @@
   "listes_html": {
    "statut": "ok",
    "lues": 50,
-   "titres_retenus": 4,
+   "titres_retenus": 5,
    "debug": {
     "iagora": [
      "fiche sans entreprise, extrait 'e Future of Finance by identifying, developing, and scaling AI use cases that drive operational excellence across North America.<br />\\n<br />\\nThe person will also be responsible for ensuring that the company’s financial systems and processes comply with relevant laws and regulations and plays a critical role in maintaining the integrity and legal compliance of the financial operations.<br />\\n<br />\\nThey will ensure the full lifecycle of projects by following the Airbus project management methodo'",
-     "pages lues : 2, fiches ouvertes : 4, avec entreprise : 0"
+     "pages lues : 2, fiches ouvertes : 5, avec entreprise : 0"
     ]
    }
   },
