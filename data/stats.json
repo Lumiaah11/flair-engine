@@ -1,22 +1,22 @@
 {
- "maj": "2026-12-22T10:17:28+00:00",
+ "maj": "2026-12-23T10:06:40+00:00",
  "compteurs": {
   "sources_ok": 126,
   "sources_en_erreur": 18,
-  "titres_retenus": 165,
-  "offres_gardees": 164,
-  "nouvelles": 3,
-  "offres_lues": 18299
+  "titres_retenus": 171,
+  "offres_gardees": 167,
+  "nouvelles": 5,
+  "offres_lues": 18251
  },
  "rejets_par_raison": {
+  "5 ans d'expérience demandés": 14,
   "8 ans d'expérience demandés": 14,
-  "5 ans d'expérience demandés": 13,
   "4 ans d'expérience demandés": 9,
   "7 ans d'expérience demandés": 8,
   "10 ans d'expérience demandés": 7,
+  "annonce rédigée en allemand": 5,
   "6 ans d'expérience demandés": 3,
   "conseil IT ou digital": 3,
-  "annonce rédigée en allemand": 3,
   "langue exigée : Italien": 3,
   "12 ans d'expérience demandés": 2,
   "langue exigée : Allemand": 2,
@@ -27,27 +27,27 @@
  "sources": {
   "Stripe (greenhouse)": {
    "statut": "ok",
-   "lues": 731,
+   "lues": 727,
    "titres_retenus": 11
   },
   "Airbnb (greenhouse)": {
    "statut": "ok",
-   "lues": 195,
+   "lues": 198,
    "titres_retenus": 0
   },
   "Anthropic (greenhouse)": {
    "statut": "ok",
-   "lues": 732,
+   "lues": 737,
    "titres_retenus": 15
   },
   "Datadog (greenhouse)": {
    "statut": "ok",
-   "lues": 396,
+   "lues": 387,
    "titres_retenus": 0
   },
   "Databricks (greenhouse)": {
    "statut": "ok",
-   "lues": 728,
+   "lues": 730,
    "titres_retenus": 0
   },
   "Figma (greenhouse)": {
@@ -57,17 +57,17 @@
   },
   "Coinbase (greenhouse)": {
    "statut": "ok",
-   "lues": 219,
+   "lues": 220,
    "titres_retenus": 2
   },
   "Cloudflare (greenhouse)": {
    "statut": "ok",
-   "lues": 557,
+   "lues": 549,
    "titres_retenus": 0
   },
   "Scale AI (greenhouse)": {
    "statut": "ok",
-   "lues": 150,
+   "lues": 151,
    "titres_retenus": 0
   },
   "Duolingo (greenhouse)": {
@@ -77,32 +77,32 @@
   },
   "DoorDash (greenhouse)": {
    "statut": "ok",
-   "lues": 386,
-   "titres_retenus": 13
+   "lues": 391,
+   "titres_retenus": 14
   },
   "Adyen (greenhouse)": {
    "statut": "ok",
-   "lues": 201,
+   "lues": 200,
    "titres_retenus": 0
   },
   "Robinhood (greenhouse)": {
    "statut": "ok",
-   "lues": 216,
+   "lues": 219,
    "titres_retenus": 1
   },
   "Brex (greenhouse)": {
    "statut": "ok",
-   "lues": 283,
+   "lues": 279,
    "titres_retenus": 0
   },
   "Lyft (greenhouse)": {
    "statut": "ok",
-   "lues": 148,
+   "lues": 156,
    "titres_retenus": 0
   },
   "Pinterest (greenhouse)": {
    "statut": "ok",
-   "lues": 127,
+   "lues": 124,
    "titres_retenus": 0
   },
   "Dropbox (greenhouse)": {
@@ -117,67 +117,67 @@
   },
   "GitLab (greenhouse)": {
    "statut": "ok",
-   "lues": 230,
+   "lues": 232,
    "titres_retenus": 0
   },
   "Twilio (greenhouse)": {
    "statut": "ok",
-   "lues": 107,
+   "lues": 109,
    "titres_retenus": 1
   },
   "Okta (greenhouse)": {
    "statut": "ok",
-   "lues": 336,
+   "lues": 327,
    "titres_retenus": 1
   },
   "MongoDB (greenhouse)": {
    "statut": "ok",
-   "lues": 449,
+   "lues": 446,
    "titres_retenus": 1
   },
   "Discord (greenhouse)": {
    "statut": "ok",
-   "lues": 24,
+   "lues": 27,
    "titres_retenus": 1
   },
   "Reddit (greenhouse)": {
    "statut": "ok",
-   "lues": 174,
+   "lues": 170,
    "titres_retenus": 0
   },
   "Instacart (greenhouse)": {
    "statut": "ok",
-   "lues": 72,
+   "lues": 65,
    "titres_retenus": 0
   },
   "Chime (greenhouse)": {
    "statut": "ok",
-   "lues": 77,
+   "lues": 74,
    "titres_retenus": 2
   },
   "Affirm (greenhouse)": {
    "statut": "ok",
-   "lues": 210,
+   "lues": 208,
    "titres_retenus": 0
   },
   "Toast (greenhouse)": {
    "statut": "ok",
-   "lues": 321,
+   "lues": 311,
    "titres_retenus": 4
   },
   "Gusto (greenhouse)": {
    "statut": "ok",
-   "lues": 82,
+   "lues": 83,
    "titres_retenus": 0
   },
   "Flexport (greenhouse)": {
    "statut": "ok",
-   "lues": 227,
+   "lues": 226,
    "titres_retenus": 0
   },
   "Faire (greenhouse)": {
    "statut": "ok",
-   "lues": 70,
+   "lues": 67,
    "titres_retenus": 1
   },
   "Airtable (greenhouse)": {
@@ -187,7 +187,7 @@
   },
   "Samsara (greenhouse)": {
    "statut": "ok",
-   "lues": 318,
+   "lues": 312,
    "titres_retenus": 1
   },
   "Monzo (greenhouse)": {
@@ -211,7 +211,7 @@
   },
   "Dataiku (greenhouse)": {
    "statut": "ok",
-   "lues": 34,
+   "lues": 33,
    "titres_retenus": 0
   },
   "Contentsquare (lever)": {
@@ -231,12 +231,12 @@
   },
   "SoFi (greenhouse)": {
    "statut": "ok",
-   "lues": 71,
+   "lues": 73,
    "titres_retenus": 0
   },
   "Bridgewater Associates (greenhouse)": {
    "statut": "ok",
-   "lues": 15,
+   "lues": 13,
    "titres_retenus": 0
   },
   "General Atlantic (greenhouse)": {
@@ -290,13 +290,13 @@
   },
   "Zoox (lever)": {
    "statut": "ok",
-   "lues": 280,
+   "lues": 282,
    "titres_retenus": 0
   },
   "Doctolib (ashby)": {
    "statut": "ok",
-   "lues": 115,
-   "titres_retenus": 0
+   "lues": 116,
+   "titres_retenus": 1
   },
   "Aircall (lever)": {
    "statut": "erreur",
@@ -309,7 +309,7 @@
   },
   "Alan (ashby)": {
    "statut": "ok",
-   "lues": 119,
+   "lues": 117,
    "titres_retenus": 1
   },
   "Back Market (ashby)": {
@@ -338,28 +338,28 @@
   },
   "OpenAI (ashby)": {
    "statut": "ok",
-   "lues": 893,
+   "lues": 891,
    "titres_retenus": 16
   },
   "Ramp (ashby)": {
    "statut": "ok",
-   "lues": 181,
+   "lues": 180,
    "titres_retenus": 1
   },
   "Notion (ashby)": {
    "statut": "ok",
-   "lues": 176,
+   "lues": 174,
    "titres_retenus": 2
   },
   "Perplexity (ashby)": {
    "statut": "ok",
-   "lues": 151,
+   "lues": 148,
    "titres_retenus": 0
   },
   "ElevenLabs (ashby)": {
    "statut": "ok",
-   "lues": 79,
-   "titres_retenus": 0
+   "lues": 74,
+   "titres_retenus": 1
   },
   "Deel (ashby)": {
    "statut": "erreur",
@@ -382,17 +382,17 @@
   },
   "Pigment (lever)": {
    "statut": "ok",
-   "lues": 119,
+   "lues": 117,
    "titres_retenus": 1
   },
   "Harvey (ashby)": {
    "statut": "ok",
-   "lues": 320,
+   "lues": 324,
    "titres_retenus": 0
   },
   "Cohere (ashby)": {
    "statut": "ok",
-   "lues": 139,
+   "lues": 137,
    "titres_retenus": 0
   },
   "Mercury (ashby)": {
@@ -402,17 +402,17 @@
   },
   "Sierra (ashby)": {
    "statut": "ok",
-   "lues": 191,
+   "lues": 194,
    "titres_retenus": 2
   },
   "EliseAI (ashby)": {
    "statut": "ok",
-   "lues": 121,
+   "lues": 120,
    "titres_retenus": 11
   },
   "Clay (ashby)": {
    "statut": "ok",
-   "lues": 55,
+   "lues": 54,
    "titres_retenus": 4
   },
   "Visa (smartrecruiters)": {
@@ -428,16 +428,16 @@
   "Bosch (smartrecruiters)": {
    "statut": "ok",
    "lues": 1268,
-   "titres_retenus": 7
+   "titres_retenus": 9
   },
   "Delivery Hero (smartrecruiters)": {
    "statut": "ok",
-   "lues": 1200,
+   "lues": 1203,
    "titres_retenus": 3
   },
   "Ubisoft (smartrecruiters)": {
    "statut": "ok",
-   "lues": 162,
+   "lues": 161,
    "titres_retenus": 0
   },
   "OneTrack.AI (workable)": {
@@ -501,12 +501,12 @@
   },
   "Mirakl (greenhouse)": {
    "statut": "ok",
-   "lues": 24,
+   "lues": 23,
    "titres_retenus": 0
   },
   "Algolia (greenhouse)": {
    "statut": "ok",
-   "lues": 21,
+   "lues": 19,
    "titres_retenus": 0
   },
   "Artefact (greenhouse)": {
@@ -521,7 +521,7 @@
   },
   "Ivalua (greenhouse)": {
    "statut": "ok",
-   "lues": 32,
+   "lues": 31,
    "titres_retenus": 0
   },
   "Dashlane (greenhouse)": {
@@ -536,12 +536,12 @@
   },
   "DiliTrust (lever)": {
    "statut": "ok",
-   "lues": 26,
+   "lues": 25,
    "titres_retenus": 0
   },
   "Swile (lever)": {
    "statut": "ok",
-   "lues": 22,
+   "lues": 23,
    "titres_retenus": 0
   },
   "Malt (lever)": {
@@ -591,12 +591,12 @@
   },
   "Pennylane (ashby)": {
    "statut": "ok",
-   "lues": 208,
+   "lues": 212,
    "titres_retenus": 2
   },
   "Voodoo (ashby)": {
    "statut": "ok",
-   "lues": 99,
+   "lues": 97,
    "titres_retenus": 0
   },
   "Hexa (ashby)": {
@@ -606,12 +606,12 @@
   },
   "H Company (ashby)": {
    "statut": "ok",
-   "lues": 25,
+   "lues": 26,
    "titres_retenus": 0
   },
   "Dust (ashby)": {
    "statut": "ok",
-   "lues": 28,
+   "lues": 29,
    "titres_retenus": 0
   },
   "Photoroom (ashby)": {
@@ -666,17 +666,17 @@
   },
   "Accor (smartrecruiters)": {
    "statut": "ok",
-   "lues": 159,
+   "lues": 161,
    "titres_retenus": 0
   },
   "Devoteam (smartrecruiters)": {
    "statut": "ok",
-   "lues": 909,
+   "lues": 908,
    "titres_retenus": 8
   },
   "Coface (smartrecruiters)": {
    "statut": "ok",
-   "lues": 284,
+   "lues": 283,
    "titres_retenus": 0
   },
   "Saint-Gobain (smartrecruiters)": {
@@ -686,7 +686,7 @@
   },
   "Believe (smartrecruiters)": {
    "statut": "ok",
-   "lues": 33,
+   "lues": 37,
    "titres_retenus": 0
   },
   "LVMH (smartrecruiters)": {
@@ -729,17 +729,17 @@
   "listes_html": {
    "statut": "ok",
    "lues": 50,
-   "titres_retenus": 5,
+   "titres_retenus": 6,
    "debug": {
     "iagora": [
-     "fiche sans entreprise, extrait 'e Future of Finance by identifying, developing, and scaling AI use cases that drive operational excellence across North America.<br />\\n<br />\\nThe person will also be responsible for ensuring that the company’s financial systems and processes comply with relevant laws and regulations and plays a critical role in maintaining the integrity and legal compliance of the financial operations.<br />\\n<br />\\nThey will ensure the full lifecycle of projects by following the Airbus project management methodo'",
-     "pages lues : 2, fiches ouvertes : 5, avec entreprise : 0"
+     "fiche sans entreprise, extrait ' Health, Air Liquide is present in 80 countries with approximately 66,000 employees and serves more than 3,6 million customers and patients. Oxygen, nitrogen and hydrogen have been at the core of the company’s activities since its creation in 1902. Air Liquide’s ambition is to be the leader in its industry, delivering long-term performance and acting responsibly.<br />\\n<br />\\nHow will you CONTRIBUTE and GROW?<br />\\n<br />\\nAt Airgas, we are committed to building a diverse and inclusive workplace '",
+     "pages lues : 2, fiches ouvertes : 6, avec entreprise : 0"
     ]
    }
   },
   "service_public": {
    "statut": "ok",
-   "lues": 77,
+   "lues": 76,
    "titres_retenus": 10
   }
  }
