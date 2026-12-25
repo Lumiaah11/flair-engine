@@ -1,43 +1,77 @@
 {
- "maj": "2026-12-24T10:26:33+00:00",
- "date": "2026-12-24",
- "total": 1,
+ "maj": "2026-12-25T10:38:13+00:00",
+ "date": "2026-12-25",
+ "total": 2,
  "offres": [
   {
-   "id": "4ea3ac38dfb2c5e5",
-   "source": "teamtailor",
-   "entreprise": "Converteo",
-   "titre": "Consultant Strategy & AI - H/F - CDI",
-   "lieu": "Paris, France",
-   "url": "https://jobs.converteo.com/jobs/8943201-consultant-strategy-ai-h-f-cdi",
-   "publiee": "2026-12-23",
+   "id": "418d63dc84f7e2cc",
+   "source": "service_public",
+   "entreprise": "Centre Hospitalier d'Évron",
+   "titre": "CHARGÉ(E) DE MISSION Développement stratégique, performance et coopérations territoriales (F/H)",
+   "lieu": "Mayenne (53), France",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-developpement-strategique-performance-et-cooperations-territoriales-fh-reference-2026-2511231/",
+   "publiee": "2026-12-24",
    "pays_iso": "FR",
    "vie": false,
-   "contrat": "CDI",
+   "contrat": "CDD",
    "teletravail": false,
-   "famille": "Conseil en stratégie",
+   "famille": "Stratégie corporate",
    "pays": "France",
    "zone": "France",
-   "code": "PAR",
+   "code": "FR",
    "autorisation": "OK · France",
-   "annees_exp": 1,
+   "annees_exp": null,
    "langues_exigees": [],
    "drapeaux": [
-    "1 an demandé",
-    "Strat tech ou IA"
+    "Secteur public"
    ],
-   "score_auto": 83,
+   "score_auto": 58,
    "detail_score": {
-    "poste": 24,
-    "seniorite": 20,
+    "poste": 9,
+    "seniorite": 12,
     "autorisation": 15,
     "langues": 10,
     "demarrage": 7,
-    "employeur": 7
+    "employeur": 5
    },
-   "extrait": "Description de l'entreprise \n Converteo est une société de conseil et de services technologiques qui pilote la transformation de ses clients grâce à la Data, l'IA et l'Agentique. De la stratégie à l’exécution, ses 450+ consultants et experts déploient les solutions technologiques les plus avancées pour plus de 200 acteurs majeurs de l’économie. Fondé en 2007, Converteo a son siège à Paris et dispose de bureaux à New York, Toronto, Madrid et Milan.\n Découvrez le Hub Conseil Business \n Le Hub Conseil Business - 180 personnes . Un cabinet. Deux accélérateurs.\nLe Hub Conseil Business, c'est la rencontre entre l'expertise métier du marketing digital et l'ambition d'une transformation plus large. Un pôle de consulting à part entière, où la rigueur des savoir-faire sectoriels rencontre la capacité à réinventer les modèles.\n Découvrez le pool Strategy & AI \n Converteo s'organise autour de deux hubs : le Hub Conseil , qui porte nos expertises business et marketing, et le Hub Tech , qui déploie la data et l'IA à grande échelle.\n Le pool Strategy & AI est à la croisée des deux. Ses consultants ne dépendent d'aucun hub : ils sont staffés de façon transverse sur les missions les plus…",
-   "premiere_vue": "2026-12-24",
-   "derniere_vue": "2026-12-24"
+   "extrait": "Employeur : Centre Hospitalier d'Évron\nVos missions : directement rattaché(e) au Directeur et en lien étroit avec l'équipe de direction, les responsables de services, les équipes médicales et soignantes ainsi que les partenaires territoriaux, vous contribuerez à la conduite de projets stratégiques et opérationnels.Vos missions s'articuleront autour de quatre axes principaux.1. Développement et transformation de l'offre sanitaire et médico-sociale- Analyser les besoins du territoire et identifier les opportunités d'évolution de l'offre de soins et d'accompagnement.- Réaliser des études d'opportunité et de faisabilité pour le développement de nouvelles activités.- Accompagner les projets de transformation de l'offre sanitaire et médico-sociale- Contribuer à la structuration du projet de Service autonomie à domicile (SAD) mixte.2. Analyse de la performance et amélioration de l'efficience- Analyser l'activité et le fonctionnement des différents secteurs du Centre Hospitalier.- Identifier les leviers d'amélioration de la performance médico-économique et organisationnelle.- Étudier les perspectives d'évolution des organisations et leurs impacts économiques et opérationnels.- Élaborer…",
+   "premiere_vue": "2026-12-25",
+   "derniere_vue": "2026-12-25"
+  },
+  {
+   "id": "f1ea6c5455b094d2",
+   "source": "service_public",
+   "entreprise": "Ministère de l'interieur",
+   "titre": "PREF69 - Chargé(e) de la veille stratégique, de la qualité et de l'animation interne",
+   "lieu": "Rhône (69), France",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/pref69---chargee-de-la-veille-strategique-de-la-qualite-et-de-l-animation-interne-reference-MINT_BA069ATA-130301/",
+   "publiee": "2026-12-24",
+   "pays_iso": "FR",
+   "vie": false,
+   "contrat": "CDD",
+   "teletravail": false,
+   "famille": "Stratégie corporate",
+   "pays": "France",
+   "zone": "France",
+   "code": "FR",
+   "autorisation": "OK · France",
+   "annees_exp": null,
+   "langues_exigees": [],
+   "drapeaux": [
+    "Secteur public"
+   ],
+   "score_auto": 58,
+   "detail_score": {
+    "poste": 9,
+    "seniorite": 12,
+    "autorisation": 15,
+    "langues": 10,
+    "demarrage": 7,
+    "employeur": 5
+   },
+   "extrait": "Employeur : Préfecture du Rhône\nGroupe RIFSEEP: 2Vos activités principalesMission de veille stratégique à destination principale du SGAR, de ses adjoints, des cadres en responsabilité, des agents : → veille réglementaire : journal officiel, nominations, textes/circulaires impactant les politiques publiques suivies.→ veille politique et territoriale : veille sur les sujets d’actualité, à l’échelle européenne, nationale, régionale, locale en lien avec les politiques publiques suivies. Vous constituez cette veille globale et êtes force de proposition dans les modalités de sa diffusion. Des notes spécifiques et stratégiques peuvent vous êtes confiées sur les sujets d’actualité. Vous supervisez le choix des abonnements au sein du SGAR. Vous assurez la lecture communicante des sujets portés à l’attention des SGAR et du cabinet, assurez le lien avec le service régional de la communication interministériel à cet effet selon les modalités de répartitions arrêtées. Vous êtes le garant de la qualité des procédures, dans un objectif constant de fluidité des process, d’amélioration continue et de qualité de service : diagnostic des processus de travail existant, cartographies idoines, mise en…",
+   "premiere_vue": "2026-12-25",
+   "derniere_vue": "2026-12-25"
   }
  ]
 }
