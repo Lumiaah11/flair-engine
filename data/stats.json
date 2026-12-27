@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-26T10:04:19+00:00",
+ "maj": "2026-12-27T10:20:29+00:00",
  "compteurs": {
   "sources_ok": 126,
   "sources_en_erreur": 18,
   "titres_retenus": 163,
-  "offres_gardees": 163,
+  "offres_gardees": 160,
   "nouvelles": 0,
-  "offres_lues": 18196
+  "offres_lues": 18205
  },
  "rejets_par_raison": {
   "8 ans d'expérience demandés": 14,
@@ -38,7 +38,7 @@
   },
   "Anthropic (greenhouse)": {
    "statut": "ok",
-   "lues": 736,
+   "lues": 738,
    "titres_retenus": 15
   },
   "Datadog (greenhouse)": {
@@ -48,7 +48,7 @@
   },
   "Databricks (greenhouse)": {
    "statut": "ok",
-   "lues": 719,
+   "lues": 717,
    "titres_retenus": 0
   },
   "Figma (greenhouse)": {
@@ -63,12 +63,12 @@
   },
   "Cloudflare (greenhouse)": {
    "statut": "ok",
-   "lues": 542,
+   "lues": 541,
    "titres_retenus": 0
   },
   "Scale AI (greenhouse)": {
    "statut": "ok",
-   "lues": 145,
+   "lues": 150,
    "titres_retenus": 0
   },
   "Duolingo (greenhouse)": {
@@ -83,12 +83,12 @@
   },
   "Adyen (greenhouse)": {
    "statut": "ok",
-   "lues": 194,
+   "lues": 193,
    "titres_retenus": 0
   },
   "Robinhood (greenhouse)": {
    "statut": "ok",
-   "lues": 217,
+   "lues": 218,
    "titres_retenus": 1
   },
   "Brex (greenhouse)": {
@@ -128,7 +128,7 @@
   },
   "Okta (greenhouse)": {
    "statut": "ok",
-   "lues": 314,
+   "lues": 313,
    "titres_retenus": 0
   },
   "MongoDB (greenhouse)": {
@@ -188,12 +188,12 @@
   },
   "Samsara (greenhouse)": {
    "statut": "ok",
-   "lues": 311,
+   "lues": 324,
    "titres_retenus": 1
   },
   "Monzo (greenhouse)": {
    "statut": "ok",
-   "lues": 63,
+   "lues": 62,
    "titres_retenus": 0
   },
   "N26 (greenhouse)": {
@@ -291,12 +291,12 @@
   },
   "Zoox (lever)": {
    "statut": "ok",
-   "lues": 286,
+   "lues": 284,
    "titres_retenus": 0
   },
   "Doctolib (ashby)": {
    "statut": "ok",
-   "lues": 117,
+   "lues": 116,
    "titres_retenus": 1
   },
   "Aircall (lever)": {
@@ -354,7 +354,7 @@
   },
   "Perplexity (ashby)": {
    "statut": "ok",
-   "lues": 152,
+   "lues": 153,
    "titres_retenus": 0
   },
   "ElevenLabs (ashby)": {
@@ -428,12 +428,12 @@
   },
   "Bosch (smartrecruiters)": {
    "statut": "ok",
-   "lues": 1263,
+   "lues": 1262,
    "titres_retenus": 10
   },
   "Delivery Hero (smartrecruiters)": {
    "statut": "ok",
-   "lues": 1203,
+   "lues": 1199,
    "titres_retenus": 3
   },
   "Ubisoft (smartrecruiters)": {
@@ -461,7 +461,7 @@
   },
   "Salesforce (workday)": {
    "statut": "ok",
-   "lues": 182,
+   "lues": 181,
    "titres_retenus": 1
   },
   "Adobe (workday)": {
@@ -672,7 +672,7 @@
   },
   "Devoteam (smartrecruiters)": {
    "statut": "ok",
-   "lues": 907,
+   "lues": 909,
    "titres_retenus": 8
   },
   "Coface (smartrecruiters)": {
