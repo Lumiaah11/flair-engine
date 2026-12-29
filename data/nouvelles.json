@@ -1,6 +1,42 @@
 {
- "maj": "2026-12-28T11:35:54+00:00",
- "date": "2026-12-28",
- "total": 0,
- "offres": []
+ "maj": "2026-12-29T11:02:36+00:00",
+ "date": "2026-12-29",
+ "total": 1,
+ "offres": [
+  {
+   "id": "9ae1ec5a329ddd47",
+   "source": "service_public",
+   "entreprise": "Etablissements publics locaux",
+   "titre": "Chargé de mission stratégies patrimoniales (H/F) - METROPOLE LYON",
+   "lieu": "Rhône (69), France",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-strategies-patrimoniales-hf---metropole-lyon-reference-O069261228000023/",
+   "publiee": "2026-12-28",
+   "pays_iso": "FR",
+   "vie": false,
+   "contrat": "CDD",
+   "teletravail": false,
+   "famille": "Stratégie corporate",
+   "pays": "France",
+   "zone": "France",
+   "code": "FR",
+   "autorisation": "OK · France",
+   "annees_exp": null,
+   "langues_exigees": [],
+   "drapeaux": [
+    "Secteur public"
+   ],
+   "score_auto": 70,
+   "detail_score": {
+    "poste": 21,
+    "seniorite": 12,
+    "autorisation": 15,
+    "langues": 10,
+    "demarrage": 7,
+    "employeur": 5
+   },
+   "extrait": "Employeur : Etablissements publics locaux\nVous aspirez à exercer votre métier au sein d'une structure publique territoriale, porteuse de valeurs fortes, et souhaitez vous mettre au service de l'intérêt général ?Alors rejoignez la Métropole de Lyon ! Ses 9 600 collaborateurs contribuent aux politiques publiques inédites et ambitieuses au service de la population - 1,4 millions d'habitants - et du territoire.La Direction des Projets et de l’Énergie du Bâtiment (DPEB) porte la stratégie et la maîtrise d’ouvrage des bâtiments. Elle coordonne les politiques de rénovation, de construction et d’optimisation énergétique du patrimoine bâti de la Métropole de Lyon. Dans ce cadre, vous intégrez la mission stratégie patrimoniale, une équipe qui structure les données patrimoniales, élabore les schémas directeurs immobiliers, et prépare les projets immobiliers.Consultez le détail complet de l'offre sur la page https://www.emploi-territorial.fr/offre/o069261228000023-charge-mission-strategies-patrimoniales?pk_campaign=ep ou en cliquant sur le bouton \"Postuler sur le site employeur\".\nEmploi ouvert aux titulaires et aux contractuels \nNon renseigné ",
+   "premiere_vue": "2026-12-29",
+   "derniere_vue": "2026-12-29"
+  }
+ ]
 }
