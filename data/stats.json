@@ -1,18 +1,18 @@
 {
- "maj": "2026-12-30T10:48:14+00:00",
+ "maj": "2026-12-31T10:59:44+00:00",
  "compteurs": {
   "sources_ok": 126,
   "sources_en_erreur": 18,
-  "titres_retenus": 161,
-  "offres_gardees": 158,
+  "titres_retenus": 157,
+  "offres_gardees": 157,
   "nouvelles": 2,
-  "offres_lues": 18110
+  "offres_lues": 18055
  },
  "rejets_par_raison": {
   "8 ans d'expérience demandés": 13,
   "5 ans d'expérience demandés": 12,
-  "4 ans d'expérience demandés": 10,
   "7 ans d'expérience demandés": 8,
+  "4 ans d'expérience demandés": 7,
   "10 ans d'expérience demandés": 6,
   "annonce rédigée en allemand": 5,
   "conseil IT ou digital": 4,
@@ -28,7 +28,7 @@
  "sources": {
   "Stripe (greenhouse)": {
    "statut": "ok",
-   "lues": 720,
+   "lues": 717,
    "titres_retenus": 11
   },
   "Airbnb (greenhouse)": {
@@ -48,7 +48,7 @@
   },
   "Databricks (greenhouse)": {
    "statut": "ok",
-   "lues": 685,
+   "lues": 684,
    "titres_retenus": 0
   },
   "Figma (greenhouse)": {
@@ -63,12 +63,12 @@
   },
   "Cloudflare (greenhouse)": {
    "statut": "ok",
-   "lues": 534,
+   "lues": 533,
    "titres_retenus": 0
   },
   "Scale AI (greenhouse)": {
    "statut": "ok",
-   "lues": 151,
+   "lues": 152,
    "titres_retenus": 0
   },
   "Duolingo (greenhouse)": {
@@ -78,17 +78,17 @@
   },
   "DoorDash (greenhouse)": {
    "statut": "ok",
-   "lues": 395,
+   "lues": 393,
    "titres_retenus": 13
   },
   "Adyen (greenhouse)": {
    "statut": "ok",
-   "lues": 191,
+   "lues": 190,
    "titres_retenus": 0
   },
   "Robinhood (greenhouse)": {
    "statut": "ok",
-   "lues": 219,
+   "lues": 217,
    "titres_retenus": 1
   },
   "Brex (greenhouse)": {
@@ -113,12 +113,12 @@
   },
   "Asana (greenhouse)": {
    "statut": "ok",
-   "lues": 117,
+   "lues": 116,
    "titres_retenus": 1
   },
   "GitLab (greenhouse)": {
    "statut": "ok",
-   "lues": 244,
+   "lues": 243,
    "titres_retenus": 0
   },
   "Twilio (greenhouse)": {
@@ -128,7 +128,7 @@
   },
   "Okta (greenhouse)": {
    "statut": "ok",
-   "lues": 309,
+   "lues": 307,
    "titres_retenus": 0
   },
   "MongoDB (greenhouse)": {
@@ -158,27 +158,27 @@
   },
   "Affirm (greenhouse)": {
    "statut": "ok",
-   "lues": 199,
+   "lues": 194,
    "titres_retenus": 0
   },
   "Toast (greenhouse)": {
    "statut": "ok",
-   "lues": 297,
-   "titres_retenus": 3
+   "lues": 289,
+   "titres_retenus": 0
   },
   "Gusto (greenhouse)": {
    "statut": "ok",
-   "lues": 86,
+   "lues": 85,
    "titres_retenus": 0
   },
   "Flexport (greenhouse)": {
    "statut": "ok",
-   "lues": 234,
+   "lues": 236,
    "titres_retenus": 0
   },
   "Faire (greenhouse)": {
    "statut": "ok",
-   "lues": 69,
+   "lues": 70,
    "titres_retenus": 2
   },
   "Airtable (greenhouse)": {
@@ -188,7 +188,7 @@
   },
   "Samsara (greenhouse)": {
    "statut": "ok",
-   "lues": 314,
+   "lues": 307,
    "titres_retenus": 1
   },
   "Monzo (greenhouse)": {
@@ -198,7 +198,7 @@
   },
   "N26 (greenhouse)": {
    "statut": "ok",
-   "lues": 16,
+   "lues": 17,
    "titres_retenus": 0
   },
   "GetYourGuide (greenhouse)": {
@@ -207,12 +207,12 @@
   },
   "Celonis (greenhouse)": {
    "statut": "ok",
-   "lues": 247,
+   "lues": 238,
    "titres_retenus": 0
   },
   "Dataiku (greenhouse)": {
    "statut": "ok",
-   "lues": 33,
+   "lues": 32,
    "titres_retenus": 0
   },
   "Contentsquare (lever)": {
@@ -232,7 +232,7 @@
   },
   "SoFi (greenhouse)": {
    "statut": "ok",
-   "lues": 77,
+   "lues": 78,
    "titres_retenus": 0
   },
   "Bridgewater Associates (greenhouse)": {
@@ -252,7 +252,7 @@
   },
   "Point72 (greenhouse)": {
    "statut": "ok",
-   "lues": 201,
+   "lues": 200,
    "titres_retenus": 2
   },
   "ICONIQ (greenhouse)": {
@@ -315,7 +315,7 @@
   },
   "Back Market (ashby)": {
    "statut": "ok",
-   "lues": 23,
+   "lues": 25,
    "titres_retenus": 0
   },
   "Ledger (ashby)": {
@@ -344,7 +344,7 @@
   },
   "Ramp (ashby)": {
    "statut": "ok",
-   "lues": 176,
+   "lues": 175,
    "titres_retenus": 1
   },
   "Notion (ashby)": {
@@ -354,12 +354,12 @@
   },
   "Perplexity (ashby)": {
    "statut": "ok",
-   "lues": 153,
+   "lues": 152,
    "titres_retenus": 0
   },
   "ElevenLabs (ashby)": {
    "statut": "ok",
-   "lues": 67,
+   "lues": 66,
    "titres_retenus": 1
   },
   "Deel (ashby)": {
@@ -388,12 +388,12 @@
   },
   "Harvey (ashby)": {
    "statut": "ok",
-   "lues": 323,
+   "lues": 324,
    "titres_retenus": 0
   },
   "Cohere (ashby)": {
    "statut": "ok",
-   "lues": 140,
+   "lues": 139,
    "titres_retenus": 0
   },
   "Mercury (ashby)": {
@@ -428,7 +428,7 @@
   },
   "Bosch (smartrecruiters)": {
    "statut": "ok",
-   "lues": 1260,
+   "lues": 1259,
    "titres_retenus": 8
   },
   "Delivery Hero (smartrecruiters)": {
@@ -438,7 +438,7 @@
   },
   "Ubisoft (smartrecruiters)": {
    "statut": "ok",
-   "lues": 160,
+   "lues": 158,
    "titres_retenus": 0
   },
   "OneTrack.AI (workable)": {
@@ -462,7 +462,7 @@
   "Salesforce (workday)": {
    "statut": "ok",
    "lues": 181,
-   "titres_retenus": 2
+   "titres_retenus": 1
   },
   "Adobe (workday)": {
    "statut": "erreur",
@@ -517,7 +517,7 @@
   },
   "Shift Technology (greenhouse)": {
    "statut": "ok",
-   "lues": 16,
+   "lues": 11,
    "titres_retenus": 0
   },
   "Ivalua (greenhouse)": {
@@ -547,7 +547,7 @@
   },
   "Malt (lever)": {
    "statut": "ok",
-   "lues": 26,
+   "lues": 24,
    "titres_retenus": 0
   },
   "360Learning (lever)": {
@@ -592,7 +592,7 @@
   },
   "Pennylane (ashby)": {
    "statut": "ok",
-   "lues": 199,
+   "lues": 198,
    "titres_retenus": 1
   },
   "Voodoo (ashby)": {
@@ -642,7 +642,7 @@
   },
   "Exotec (workable)": {
    "statut": "ok",
-   "lues": 72,
+   "lues": 71,
    "titres_retenus": 0
   },
   "Withings (workable)": {
@@ -667,12 +667,12 @@
   },
   "Accor (smartrecruiters)": {
    "statut": "ok",
-   "lues": 172,
+   "lues": 175,
    "titres_retenus": 0
   },
   "Devoteam (smartrecruiters)": {
    "statut": "ok",
-   "lues": 908,
+   "lues": 903,
    "titres_retenus": 9
   },
   "Coface (smartrecruiters)": {
@@ -733,7 +733,7 @@
    "titres_retenus": 6,
    "debug": {
     "iagora": [
-     "fiche sans entreprise, extrait ' Health, Air Liquide is present in 80 countries with approximately 66,000 employees and serves more than 3,6 million customers and patients. Oxygen, nitrogen and hydrogen have been at the core of the company’s activities since its creation in 1902. Air Liquide’s ambition is to be the leader in its industry, delivering long-term performance and acting responsibly.<br />\\n<br />\\nHow will you CONTRIBUTE and GROW?<br />\\n<br />\\nAt Airgas, we are committed to building a diverse and inclusive workplace '",
+     "fiche sans entreprise, extrait '({});</script>\\n</div>\\n\\t<div class=\"grayline tablet-up\"></div>\\n\\t\\n\\t<table class=\"jobspecs\" cellpadding=\"2\" cellspacing=\"0\" border=\"0\">\\n\\t<tr>\\n\\t<th scope=\"row\" class=\"spec\">Source:</th>\\n\\t<td class=\"desc\">Company website</td>\\n</tr>\\n\\n<tr>\\n\\t<th scope=\"row\" class=\"spec\">Posted&nbsp;on:</th>\\n\\t<td class=\"desc\">\\n\\t\\t31&nbsp;Dec&nbsp;2026\\t</td>\\n</tr>\\n\\n<tr>\\n\\t<th scope=\"row\" class=\"spec\">Type of offer:</th>\\n\\t<td class=\"desc\">V.I.E. (French international internship)</td>\\n</tr>\\n\\n<tr>\\n\\t<th scope=\"row\" class=\"spec\"'",
      "pages lues : 2, fiches ouvertes : 6, avec entreprise : 0"
     ]
    }
